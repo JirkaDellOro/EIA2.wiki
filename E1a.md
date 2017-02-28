@@ -1,3 +1,3 @@
 # Dynamic HTML: Ein kleines Memoryspiel
 
-Create an HTML-page via code, that displays this and that, but not those.
+Programmieren Sie ein kleines Memoryspiel in TypeScript. Auf einer HTML-Seite sollen wenigstens 20 kleine Quadrate dynamisch erzeugt werden, die alle zunächst das Gleiche anzeigen, im einfachsten Fall schlicht eine Farbe. Sie stellen die Karten eines Memoryspiels dar, die zu Beginn die Rücken zeigen. Bei Klick auf einen Rücken wird der Inhalt angezeigt. Das Gleiche geschieht bei Klick auf einen zweiten Kartenrücken. Dann werden die Inhalte verglichen und bei Gleichheit verschwinden die Karten. Bei Ungleichheit werden wieder die Rücken angezeigt. Während beide Karten aufgedeckt sind, ist keine Interaktion möglich. Dieser Zustand soll etwa eine Sekunde dauern. Die Inhalte der Karten können einfach Zahlen sein. Die aufzurufende HTML-Datei enthält nur einen Header mit dem Verweis auf ihr Skript
