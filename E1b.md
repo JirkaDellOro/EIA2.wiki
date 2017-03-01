@@ -1,4 +1,4 @@
-# Dynamic HTML: Die Legende von Sissa Ibn Dahir
+# Dynamic HTML: Sissa Ibn Dahir
 
 Binden Sie eine Webseite in Ihre Pr&auml;senz ein, welche die Situation auf dem Schachbrett nach der <a href="
 http://de.wikipedia.org/wiki/Sissa_ibn_Dahir" target="_blank">Legende von Sissa ibn Dahir</a> schematisch darstellt. Es soll das Schachbrett und auf jedem Feld die Anzahl der Reiskörner erkennbar sein. Der HTML-Code soll im Wesentlichen nur einen Aufruf einer Javascript-Funktion enthalten, welche dann die Seite aufbaut. Halten Sie HTML, JS und CSS weitestgehend getrennt in eigenen Dateien. <http://de.wikipedia.org/wiki/Sissa_ibn_Dahir>
