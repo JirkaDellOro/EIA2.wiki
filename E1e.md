@@ -1,4 +1,4 @@
-Dynamic HTML: Erpresserbrief
+# Dynamic HTML: Erpresserbrief
 
 Programmieren Sie mit TypeScript eine kleine Blackmailer-App!
     Es sollen die Buchstaben A bis Z in einer Sektion der Seite einzeln formatiert zur Auswahl erscheinen
