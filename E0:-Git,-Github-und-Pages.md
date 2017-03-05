@@ -4,6 +4,18 @@
  - Legen Sie sich einen Github-Account an und erstellen Sie eine Userpage
  - Stellen Sie ein, dass Sie automatisch über Aktivitäten auf Ihrem Repository benachrichtigt werden
  - Klonen Sie ihre Userpage-Repository in ein Eclipse-Project
- - Gestalten Sie dort Ihre persönlich Userpage und pushen Sie diese wieder zurück auf Github
+ - Gestalten Sie dort Ihre persönlich Userpage mit HTML und CSS
+ - Pushen Sie diese wieder zurück auf Github
+- Steckbrief
+ - Legen Sie dort auch Ihren Steckbrief und ihr Portrait ab, ggf. in einem eigenen Ordner
+ - Registrieren Sie Ihren Steckbrief auf der Kursseite
 - Github-Project und Projectpage
- - Erstellen Sie ein neues Project auf Github
+ - Erstellen Sie ein neues Projekt auf Github und erstellen Sie eine Projectpage
+ - Klonen Sie das Projekt in ein neues Projekt in Eclipse
+ - Kopieren Sie die Datei tslint-json vom EIA2-Repository in dieses Projekt
+- Eine winzige, interaktive Webseite
+ - Der Nutzer soll seinen Namen eingeben
+ - Daraufhin erscheint eine persönliche Begrüßung
+ - erstellen Sie hierfür im Projekt einen Unterordner und darin die erforderliche HTML-Seite
+ - Programmieren Sie das Verhalten in TypeScript und zwar explizit typisiert. Alle verwendeten Variablen sind also mit Typ-Annotationen zu versehen
+ - Referenzieren Sie den entstandenen JavaScript-Code von der HTML-Seite aus.
