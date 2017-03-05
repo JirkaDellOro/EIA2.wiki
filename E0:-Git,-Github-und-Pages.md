@@ -14,8 +14,13 @@
  - Klonen Sie das Projekt in ein neues Projekt in Eclipse
  - Kopieren Sie die Datei tslint-json vom EIA2-Repository in dieses Projekt
 - Eine winzige, interaktive Webseite
- - Der Nutzer soll seinen Namen eingeben
- - Daraufhin erscheint eine persönliche Begrüßung
+ - Der Nutzer soll mit Hilfe von prompt(...) seinen Namen eingeben
+ - Daraufhin erscheint eine persönliche Begrüßung auf der Seite
  - erstellen Sie hierfür im Projekt einen Unterordner und darin die erforderliche HTML-Seite
  - Programmieren Sie das Verhalten in TypeScript und zwar explizit typisiert. Alle verwendeten Variablen sind also mit Typ-Annotationen zu versehen
- - Referenzieren Sie den entstandenen JavaScript-Code von der HTML-Seite aus.
+ - Referenzieren Sie den entstandenen JavaScript-Code von der HTML-Seite aus
+ - Pushen Sie das Ergebnis zurück auf Github
+- Links
+ - erstellen Sie klickbare Links zu der Miniseite
+  - im Steckbrief und
+  - in Ihrer Userpage
