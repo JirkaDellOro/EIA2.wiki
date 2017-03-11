@@ -2,7 +2,8 @@
 
 Erstellen Sie eine TraceTable zu folgendem TypeScript-Code:
 
-`let n: number = 5;
+```
+let n: number = 5;
 let c: string;
 let x: number = 0;
 let y: number = 0;
@@ -50,4 +51,5 @@ function placeDiv(_color: string, _x: number, _y: number, _width: number, _heigh
     s.top = _y + "px";
 
     console.log(s);
-}`
+}
+```
