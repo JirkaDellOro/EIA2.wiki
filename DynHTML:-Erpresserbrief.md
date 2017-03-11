@@ -1,4 +1,3 @@
-# Dynamic HTML
 Programmieren Sie mit TypeScript eine kleine Blackmailer-App!
     Es sollen die Buchstaben A bis Z in einer Sektion der Seite einzeln formatiert zur Auswahl erscheinen
     Ein Buchstabe kann per Mausklick, sowie durch Druck auf die entsprechende Taste auf der Tastatur, ausgewählt werden. Die Auswahl wird optisch hervorgehoben.
