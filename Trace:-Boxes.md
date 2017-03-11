@@ -1,5 +1,3 @@
-#TraceTable
-
 Erstellen Sie eine TraceTable zu folgendem TypeScript-Code:
 
 ```
