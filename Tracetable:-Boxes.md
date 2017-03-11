@@ -49,7 +49,5 @@ function placeDiv(_color: string, _x: number, _y: number, _width: number, _heigh
     s.height = _height + "px";
     s.left = _x + "px";
     s.top = _y + "px";
-
-    console.log(s);
 }
 ```
