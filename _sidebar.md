@@ -4,4 +4,4 @@
 
 [[Aufgabe 1a: Tracetable | Tracetable: Boxes]]
 
-[[Aufgabe 1b: Dynamic HTML | DynHTML: Memory]]
+<!--- [[Aufgabe 1b: Dynamic HTML | DynHTML: Memory]] -->
