@@ -1,3 +1,3 @@
-Willkommen beim EIA2-Wiki!
+#Willkommen beim EIA2-Aufgabenwiki!
 
 Hier sind die Wochenaufgaben hinterlegt. Bitte im Verzeichnis rechts auswählen...
