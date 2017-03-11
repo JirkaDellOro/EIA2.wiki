@@ -1,4 +1,7 @@
-Erstellen Sie eine TraceTable zu folgendem TypeScript-Code:
+a. Erstellen Sie eine TraceTable zu untenstehendem TypeScript-Code.
+ Stellen Sie das Ergebnis grafisch auf Papier dar
+ Bringen Sie schließlich den Code zum Laufen und überprüfen Sie das Ergebnis
+ Bestimmen Sie Abweichungen zu Ihrer Erwartung und erklären Sie diese
 
 ```
 let n: number = 5;
