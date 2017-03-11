@@ -1,3 +1,3 @@
-Welcome to the EIA2 wiki!
+Willkommen beim EIA2-Wiki!
 
-Just checking if it would make sense to define the exercises for EIA2 in this wiki
+Hier sind die Wochenaufgaben hinterlegt. Bitte im Verzeichnis rechts auswählen...
