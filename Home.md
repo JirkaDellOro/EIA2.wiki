@@ -1,3 +1,36 @@
 #Willkommen beim EIA2-Aufgabenwiki!
 
 Hier sind die Wochenaufgaben hinterlegt. Bitte im Verzeichnis rechts auswählen...
+
+## Gebote
+###§I
+Die Bearbeitung der Aufgaben setzt intensive eigenständige Recherchen voraus. Die Arbeit mit den angegebenen Quellen ist zu üben und die darin enthaltenen Informationen sind tatsächlich intensiv zu studieren. Sie sind nicht nur wichtig für die Lösung der aktuellen Aufgabe. Experimentieren Sie weiter damit, auch wenn die gestellte Aufgabe bereits gelöst ist. Stellen Sie sich selbst weitere Aufgaben und Ziele!
+###§II
+Platzieren Sie zu Beginn ihres Programmcodes, außer bei Aufgabe 0, immer folgende Kommentarzeilen, wobei Sie die Texte in Klammern durch ihre persönlichen bzw. aktuellen Daten ersetzen
+````
+/*
+Aufgabe: (Nummer und Titel der Aufgabe)
+Name: (Ihr Name)
+Matrikel: (Ihre Matrikelnummer)
+Datum: (Datum der letzten Bearbeitung)
+	
+Hiermit versichere ich, dass ich diesen Code selbst geschrieben habe. Er wurde nicht kopiert und auch nicht diktiert.
+*/
+```
+###§III
+Sie dürfen sämtliche Quellen nutzen, die Ihnen zur Verfügung stehen, auch Ihre Kommilitonen und deren Arbeiten auf der Kursseite. Ein reger Wissensaustausch wird empfohlen, ebenso wie die Bildung von Lerngruppen. Nicht akzeptiert aber wird die unreflektierte Übernahme fremden Gedankengutes!
+###§IV
+Beachten Sie die Informationskaskade! Bei technischen Problemen und inhaltlichen Fragen eröffnen Sie einen Issue im Repository der Veranstaltung.  Dieses wird auch von den Betreuern und dem Professor überwacht und beantwortet. Wenden Sie sich bei persönlichen Problemen, beispielsweise bei einem nicht selbst zu verantwortendem Verzug bei der Abgabe, direkt an Ihre Betreuer. Falls die Probleme auf dieser Ebene nicht gelöst werden können, wenden Sie sich an den Professor.
+###§V
+Beginnen Sie die Arbeit an jeder Aufgabe (außer Nr. 0) mit einem Konzept. Dieses enthält immer eine oder mehrere Skizzen, eine Beschreibung der Lösung und eine Analyse, bei der bereits die wichtigsten Algorithmen aufgezeigt werden. Publizieren Sie dieses Konzept spätestens am Abend vor dem Praktikum und bringen Sie diese Vorarbeiten stets mit in die Praktikumsveranstaltung. Die Betreuer sind angehalten, die Unterstützung zu verweigern, wenn Sie keine Visualisierung Ihrer Herangehensweise vorlegen. Halten Sie sich immer Papier und Bleistift bereit, um auch während des Praktikums zu planen und zu skizzieren.
+###§VI
+Schreiben Sie sinnvolle Kommentare in Ihren Code und sparen Sie nicht daran! Sie machen es sich und Ihren Betreuern damit leichter sich zurecht zu finden.
+###§VII
+Beginnen Sie nicht erst im Praktikum mit der Arbeit, das ist zu spät! Planen Sie zu Hause und bereiten Sie den Code so weit es Ihnen möglich ist vor.
+###§VIII
+Auf der Kursseite wird ein Feedbacksystem mit Ampeln gepflegt, welche fünf Stufen anzeigen können (Grün, Grün-Gelb, Gelb, Gelb-Rot, Rot). Ihre Ampel steht zu Beginn auf Grün und wird folgendermaßen geschaltet
+1. Konzept fehlt zum Praktikumstermin	→ 1/2 Stufe
+2. Lösung nicht rechtzeitig online 	→ 1 Stufe
+3. Lösung ist unzureichend 		→ 1/2 Stufe
+4. Lösung scheint ein Plagiat zu sein 	→ 1/2 Stufe
+Die Fälle 3 und 4 sind implizit mit der Aufforderung verbunden, ihre Arbeit im folgenden Praktikum vor dem Betreuer zu verteidigen. Sofern Sie dabei die erforderliche Kompetenz nachweisen können, wird die Ampel wieder eine halbe Stufe zurück geschaltet. Seien Sie bestrebt, ihre Ampel immer auf grün zu halten! Springt sie auf Rot, ist die Qualifikation für die Abschlussarbeit verloren.
