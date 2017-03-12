@@ -30,11 +30,8 @@ Beginnen Sie nicht erst im Praktikum mit der Arbeit, das ist zu spät! Planen Si
 ###§VIII
 Auf der Kursseite wird ein Feedbacksystem mit Ampeln gepflegt, welche fünf Stufen anzeigen können (Grün, Grün-Gelb, Gelb, Gelb-Rot, Rot). Ihre Ampel steht zu Beginn auf Grün und wird folgendermaßen geschaltet
 1. Konzept fehlt zum Praktikumstermin	→ 1/2 Stufe
-
 1. Lösung nicht rechtzeitig online 	→ 1 Stufe
-
 1. Lösung ist unzureichend 		→ 1/2 Stufe
-
 1. Lösung scheint ein Plagiat zu sein 	→ 1/2 Stufe
 
 Die Fälle 3 und 4 sind implizit mit der Aufforderung verbunden, ihre Arbeit im folgenden Praktikum vor dem Betreuer zu verteidigen. Sofern Sie dabei die erforderliche Kompetenz nachweisen können, wird die Ampel wieder eine halbe Stufe zurück geschaltet. Seien Sie bestrebt, ihre Ampel immer auf grün zu halten! Springt sie auf Rot, ist die Qualifikation für die Abschlussarbeit verloren.
