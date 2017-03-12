@@ -2,7 +2,7 @@
 - Github-Account und Userpage
  - Legen Sie sich einen Github-Account an und erstellen Sie eine Userpage
  - Stellen Sie ein, dass Sie automatisch über Aktivitäten auf Ihrem Repository benachrichtigt werden
- - Klonen Sie ihre Userpage-Repository in ein Eclipse-Project
+ - Klonen Sie ihr Userpage-Repository in ein Eclipse-Project
  - Gestalten Sie dort Ihre persönlich Userpage mit HTML und CSS
  - Pushen Sie diese wieder zurück auf Github
 - Steckbrief
@@ -11,7 +11,7 @@
 - Github-Project und Projectpage
  - Erstellen Sie ein neues Projekt auf Github und erstellen Sie eine Projectpage
  - Klonen Sie das Projekt in ein neues Projekt in Eclipse
- - Kopieren Sie die Datei tslint-json vom EIA2-Repository in dieses Projekt
+ - Kopieren Sie die Datei "tslint.json" vom EIA2-Repository in dieses Projekt. Sie steuert das Verhalten des Linters, der Ihnen beim ordentlichen Erstellen des Codes hilft
 - Eine winzige, interaktive Webseite
  - Der Nutzer soll mit Hilfe von prompt(...) seinen Namen eingeben
  - Daraufhin erscheint eine persönliche Begrüßung auf der Seite
