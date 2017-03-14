@@ -12,7 +12,7 @@
  - Erstellen Sie ein neues Projekt auf Github und erstellen Sie eine Projectpage
  - Klonen Sie das Projekt in ein neues Projekt in Eclipse
  - Kopieren Sie die Datei "tslint.json" vom EIA2-Repository in dieses Projekt. Sie steuert das Verhalten des Linters, der Ihnen beim ordentlichen Erstellen des Codes hilft
-- Eine winzige, interaktive Webseite
+- Eine winzige, interaktive Webseite 
  - Der Nutzer soll mit Hilfe von prompt(...) seinen Namen eingeben
  - Daraufhin erscheint eine persönliche Begrüßung auf der Seite
  - erstellen Sie hierfür im Projekt einen Unterordner und darin die erforderliche HTML-Seite
