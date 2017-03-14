@@ -1,4 +1,3 @@
-# Hoi
 1. Installieren Sie die vorgegebene Version von Eclipse, sowie Node, TypeScript und den Linter auf ihrem Arbeitssystem, einem Stick oder einem anderen Medium
 2. Github-Account und Userpage
   - Legen Sie sich einen Github-Account an und erstellen Sie eine Userpage
@@ -6,7 +5,7 @@
   - Klonen Sie ihr Userpage-Repository in ein Eclipse-Project
   - Gestalten Sie dort Ihre persönlich Userpage mit HTML und CSS
   - Pushen Sie diese wieder zurück auf Github
-1. Steckbrief
+3. Steckbrief
   - Legen Sie dort auch Ihren Steckbrief und ihr Portrait ab, ggf. in einem eigenen Ordner
   - Registrieren Sie Ihren Steckbrief auf der Kursseite
 4. Github-Project und Projectpage
