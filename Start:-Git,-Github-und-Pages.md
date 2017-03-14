@@ -1,25 +1,25 @@
 1. Installieren Sie die vorgegebene Version von Eclipse, sowie Node, TypeScript und den Linter auf ihrem Arbeitssystem, einem Stick oder einem anderen Medium
-1. Github-Account und Userpage
+2. Github-Account und Userpage
   - Legen Sie sich einen Github-Account an und erstellen Sie eine Userpage
   - Stellen Sie ein, dass Sie automatisch über Aktivitäten auf Ihrem Repository benachrichtigt werden
   - Klonen Sie ihr Userpage-Repository in ein Eclipse-Project
   - Gestalten Sie dort Ihre persönlich Userpage mit HTML und CSS
   - Pushen Sie diese wieder zurück auf Github
-1. Steckbrief
+3. Steckbrief
  - Legen Sie dort auch Ihren Steckbrief und ihr Portrait ab, ggf. in einem eigenen Ordner
  - Registrieren Sie Ihren Steckbrief auf der Kursseite
-1. Github-Project und Projectpage
+4. Github-Project und Projectpage
  - Erstellen Sie ein neues Projekt auf Github und erstellen Sie eine Projectpage
  - Klonen Sie das Projekt in ein neues Projekt in Eclipse
  - Kopieren Sie die Datei "tslint.json" vom EIA2-Repository in dieses Projekt. Sie steuert das Verhalten des Linters, der Ihnen beim ordentlichen Erstellen des Codes hilft
-1. Eine winzige, interaktive Webseite 
+5. Eine winzige, interaktive Webseite 
  - Der Nutzer soll mit Hilfe von prompt(...) seinen Namen eingeben
  - Daraufhin erscheint eine persönliche Begrüßung auf der Seite
  - erstellen Sie hierfür im Projekt einen Unterordner und darin die erforderliche HTML-Seite
  - Programmieren Sie das Verhalten in TypeScript und zwar explizit typisiert. Alle verwendeten Variablen sind also mit Typ-Annotationen zu versehen
  - Referenzieren Sie den entstandenen JavaScript-Code von der HTML-Seite aus
  - Pushen Sie das Ergebnis zurück auf Github
-1. Links
+6. Links
  - erstellen Sie klickbare Links zu der Miniseite
   - im Steckbrief und
   - in Ihrer Userpage
