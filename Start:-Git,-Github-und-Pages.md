@@ -20,6 +20,6 @@
  - Referenzieren Sie den entstandenen JavaScript-Code von der HTML-Seite aus
  - Pushen Sie das Ergebnis zurück auf Github
 6. Links
- - erstellen Sie klickbare Links zu der Miniseite
-  - im Steckbrief und
-  - in Ihrer Userpage
+  - erstellen Sie klickbare Links zu der Miniseite
+    - im Steckbrief und
+    - in Ihrer Userpage
