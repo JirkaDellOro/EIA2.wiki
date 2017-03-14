@@ -3,6 +3,7 @@
 Hier sind die Wochenaufgaben hinterlegt. Bitte im Verzeichnis rechts auswählen...
 
 ## Gebote
+
 ###§I
 Die Bearbeitung der Aufgaben setzt intensive eigenständige Recherchen voraus. Die Arbeit mit den angegebenen Quellen ist zu üben und die darin enthaltenen Informationen sind tatsächlich intensiv zu studieren. Sie sind nicht nur wichtig für die Lösung der aktuellen Aufgabe. Experimentieren Sie weiter damit, auch wenn die gestellte Aufgabe bereits gelöst ist. Stellen Sie sich selbst weitere Aufgaben und Ziele!
 ###§II
