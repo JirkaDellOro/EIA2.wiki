@@ -28,4 +28,4 @@
   - im Steckbrief und
   - in Ihrer Userpage
 ## Gefordertes Ergebnis zur Prüfung
-Sie haben nun eine lauffähige Installation von Eclipse mit arbeitendem TypeScript- und Linter-Plugin. Sie haben einen Workspace an einem Ort Ihrer Wahl angelegt, darin zwei Projekte, eines für Ihre Userpage und eines für die EIA2-Aufgaben. Die Projekte sind verknüpft mit lokalen Git-Repositories an einem Ort Ihrer Wahl. Zudem haben Sie Verbindungen zu entsprechenden Remote-Repositories auf GitHub. Die Repositories heißen <username>.github.io für die Userpage und etwas wie EIA2 für die Aufgaben.
+Sie haben nun eine lauffähige Installation von Eclipse mit arbeitendem TypeScript- und Linter-Plugin. Sie haben einen Workspace an einem Ort Ihrer Wahl angelegt, darin zwei Projekte, eines für Ihre Userpage und eines für die EIA2-Aufgaben. Die Projekte sind verknüpft mit lokalen Git-Repositories an einem Ort Ihrer Wahl. Zudem haben Sie Verbindungen zu entsprechenden Remote-Repositories auf GitHub. Die Repositories heißen [username].github.io für die Userpage und etwas wie EIA2 für die Aufgaben.
