@@ -1,5 +1,6 @@
-## 1. Installieren Sie die vorgegebene Version von Eclipse, sowie Node, TypeScript und den Linter auf ihrem Arbeitssystem, einem Stick oder einem anderen Medium
-2. Github-Account und Userpage
+### 1. Installation
+- Installieren Sie die vorgegebene Version von Eclipse, sowie Node, TypeScript und den Linter auf ihrem Arbeitssystem, einem Stick oder einem anderen Medium
+### 1. Github-Account und Userpage
   - Legen Sie sich einen Github-Account an und erstellen Sie eine Userpage
   - Stellen Sie ein, dass Sie automatisch über Aktivitäten auf Ihrem Repository benachrichtigt werden
   - Klonen Sie ihr Userpage-Repository in ein Eclipse-Project
