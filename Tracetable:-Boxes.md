@@ -2,6 +2,7 @@
 1. Stellen Sie das Ergebnis grafisch auf Papier dar.
 1. Bringen Sie schließlich den Code zum Laufen und überprüfen Sie das Ergebnis.
 <!--- 1. Verfolgen Sie den Verlauf im Debugger. Bestimmen Sie Abweichungen zu Ihrer Erwartung und erklären Sie diese. -->
+Hinweis: Ein Konzept ist für diese Aufgabe nicht erforderlich.
 
 ```
 let n: number = 5;
