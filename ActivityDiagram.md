@@ -1,0 +1,1 @@
+Erstellen Sie ein Aktivitätsdiagramm zum Programm aus Aufgabe 1, welches Sie bereits anhand der Tracetable untersucht haben.
