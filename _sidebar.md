@@ -4,4 +4,4 @@
 
 [[Aufgabe 1: Tracetable | Tracetable: Boxes]]
 
-[[Aufgabe 2: Dynamic HTML | DynHTML: Sissa Ibn Dahir]] -->
+[[Aufgabe 2: Dynamic HTML | DynHTML: Sissa Ibn Dahir]]
