@@ -1,5 +1,4 @@
-Binden Sie eine Webseite in Ihre Pr&auml;senz ein, welche die Situation auf dem Schachbrett nach der [[
-http://de.wikipedia.org/wiki/Sissa_ibn_Dahir | Legende von Sissa ibn Dahir]] schematisch darstellt. Es soll das Schachbrett mit entsprechenden Farbwechsel und auf jedem Feld die Anzahl der Reiskörner erkennbar sein. Der HTML-Code soll im Wesentlichen nur einen Aufruf eines Javascript-Programms enthalten, welcher dann die Seite aufbaut. Halten Sie HTML, JS und CSS weitestgehend getrennt in eigenen Dateien. 
+Binden Sie eine Webseite in Ihre Pr&auml;senz ein, welche die Situation auf dem Schachbrett nach der [Legende von Sissa Ibn Dahir](http://de.wikipedia.org/wiki/Sissa_ibn_Dahir) schematisch darstellt. Es soll das Schachbrett mit entsprechenden Farbwechsel und auf jedem Feld die Anzahl der Reiskörner erkennbar sein. Der HTML-Code soll im Wesentlichen nur einen Aufruf eines Javascript-Programms enthalten, welcher dann die Seite aufbaut. Halten Sie HTML, JS und CSS weitestgehend getrennt in eigenen Dateien. 
 
 Erstellen Sie bis zum Praktikum ein Konzept hierfür, welches als Hauptbestandteil ein Aktivitätsdiagramm für das Programm enthält.
 
