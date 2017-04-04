@@ -1,0 +1,3 @@
+Entwickeln Sie ihr Programm zur Legende von Sissa Ibn Dahir weiter. Wenn der Nutzer mit der Maus auf ein Feld der ersten Reihe klickt, wird das Feld sichtbar markiert. Klickt er erneut darauf, verschwindet die Markierung wieder.
+
+Mit dem Mauscursor bewegt sich ein kleines HTML-Element. Darin wird stets die Summe der Reiskörner auf den markierten Feldern des Schachbretts angezeigt und zwar im Dezimal- und im Hexadezimalsystem.
