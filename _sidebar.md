@@ -8,4 +8,4 @@
 [[Aufgabe 2b: Activity Diagram | Activity Diagram]]
 
 [[Aufgabe 3a: Sissas Summe| Events: Sissas Summe]]
-[[Aufgabe 3b: Mau-Mau| Events: MauMau]]
+[[Aufgabe 3b: Mau-Mau| Events: Mau-Mau]]
