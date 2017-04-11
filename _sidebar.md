@@ -1,6 +1,4 @@
-#Aufgaben S17
-
-[[Gebote | Home]]
+[[Aufgaben S17| Home]]
 
 [[Aufgabe 0: Arbeitsfähigkeit | Start: Git, Github und Pages]]
 
