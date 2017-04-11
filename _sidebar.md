@@ -10,4 +10,4 @@
 [[Aufgabe 3a: Sissas Summe| Events: Sissas Summe]]
 [[Aufgabe 3b: Mau-Mau| Events: Mau-Mau]]
 
-[[Aufgabe 4: Blumewiese| Canvas: Blumenwiese]]
+[[Aufgabe 4: Blumenwiese| Canvas: Blumenwiese]]
