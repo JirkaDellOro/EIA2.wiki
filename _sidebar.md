@@ -12,4 +12,4 @@
 
 [[Aufgabe 4: Blumenwiese| Canvas: Blumenwiese]]
 
-[[Aufgabe 5: Bieneflug| Animation: Bienenflug]]
+[[Aufgabe 5: Bienenschwarm| Animation: Bienenschwarm]]
