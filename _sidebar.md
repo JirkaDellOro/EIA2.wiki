@@ -11,3 +11,5 @@
 [[Aufgabe 3b: Mau-Mau| Events: Mau-Mau]]
 
 [[Aufgabe 4: Blumenwiese| Canvas: Blumenwiese]]
+
+[[Aufgabe 5: Bieneflug| Animation: Bienenflug]]
