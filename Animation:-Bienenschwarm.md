@@ -1,3 +1,5 @@
 Beleben Sie Ihre Blumenwiese mit fliegenden Bienen! Zum Programmstart sollen 10 Bienen an der gleichen Position starten, nämlich an der Öffnung eines Bienenkorbes. Die Bienen schwärmen von dort aus, indem sie sich bei jeder Bildwiederholung ein kleines Stück in eine zufällige Richtung bewegen. Allerdings gibt es eine merkbare Vorzugsrichtung, alle Bienen bewegen sich ein kleines Stückchen mehr nach links, so als ob ein leichter Wind von rechts weht. Wenn die Bienen einen Bildrand überschreiten, treten sie von der gegenüberliegenden Seite wieder in das Bild ein. Bei Mausklick bzw. Touch auf den Canvas kommt eine weitere Biene aus dem Bienenkorb heraus.
 
-Speichern und Restaurieren des Hintergrundbildes: suchen Sie "Image" im Canvas-Ast der EIA2-Mindmap.
+Ihre Konzeption beinhaltet eine Zeichnung der Biene in einem sinnvollen, lokalen Koordinatensystem und mehrere aussagekräftige Aktivitätsdiagramme.
+
+_Speichern und Restaurieren des Hintergrundbildes: suchen Sie "Image" im Canvas-Ast der EIA2-Mindmap._
