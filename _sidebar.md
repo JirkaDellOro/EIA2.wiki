@@ -13,3 +13,6 @@
 [[Aufgabe 4: Blumenwiese| Canvas: Blumenwiese]]
 
 [[Aufgabe 5: Bienenschwarm| Animation: Bienenschwarm]]
+
+[[Aufgabe 6a: Assoziative Bienen| Interfaces: Assoziative Bienen]]
+[[Aufgabe 6b: StudiVZ| Interfaces: StudiVZ]]
