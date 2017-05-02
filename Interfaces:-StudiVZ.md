@@ -47,7 +47,7 @@ Finden Sie sinnvolle Namen und Datentypen der Informationen in StudentData. Setz
 
 **Implementation**
 
-Kopieren Sie den Code aus der Aufgabenstellung und implementieren Sie die Strukturen und Algorithmen Ihres Konzeptes. Funktionsrümpfe und das Interface bleibt der Code unverändert und wird nur an den betreffenden Stellen erweitert. 
+Kopieren Sie den Code aus der Aufgabenstellung und implementieren Sie die Strukturen und Algorithmen Ihres Konzeptes. Bis auf die Funktionsrümpfe und das Interface bleibt der Code unverändert und wird nur an diesen Stellen erweitert. 
 
 **Hinweis**
 
