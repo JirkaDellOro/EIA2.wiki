@@ -3,8 +3,9 @@ Implementieren Sie eine rudimentäre Verwaltung von Studentendaten. Erweitern Si
 „saveData“ soll einen String mit kommaseparierten Werten annehmen und damit ein neues Objekt vom Typ StudentData füllen. Die Werte sind Matrikelnummer, Name, Vorname, Alter, Geschlecht und ein Kommentar. Matrikelnummer und Alter sollen als Zahlen gespeichert werden, das Geschlecht als boolescher Wert. Die anderen Werte sollen Strings bleiben. Das Objekt soll dann im Array students abgelegt werden <!--, wobei die Matrikelnummer als Schlüssel dient-->. Die Funktion gibt einen String zurück, der die erfolgreiche Speicherung meldet, oder einen Fehler, wenn z.B. die eingegebene Matrikelnummer keine Nummer ist.
 
 „queryData“ nimmt eine Matrikelnummer entgegen und liefert den darunter in students gefundenen Datensatz als formatierten String zurück, oder eine entsprechende Meldung, wenn unter der Nummer keine Daten gefunden wurden.
+
 ´´´
-namespace StudentData {
+namespace StudiVZ {
     interface StudentData {
         // hier ist noch die richtige Datenstruktur festzulegen
     }
