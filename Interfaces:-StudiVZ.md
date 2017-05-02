@@ -3,6 +3,46 @@ Implementieren Sie eine rudimentäre Verwaltung von Studentendaten. Erweitern Si
 „saveData“ soll einen String mit kommaseparierten Werten annehmen und damit ein neues Objekt vom Typ StudentData füllen. Die Werte sind Matrikelnummer, Name, Vorname, Alter, Geschlecht und ein Kommentar. Matrikelnummer und Alter sollen als Zahlen gespeichert werden, das Geschlecht als boolescher Wert. Die anderen Werte sollen Strings bleiben. Das Objekt soll dann im Array students abgelegt werden <!--, wobei die Matrikelnummer als Schlüssel dient-->. Die Funktion gibt einen String zurück, der die erfolgreiche Speicherung meldet, oder einen Fehler, wenn z.B. die eingegebene Matrikelnummer keine Nummer ist.
 
 „queryData“ nimmt eine Matrikelnummer entgegen und liefert den darunter in students gefundenen Datensatz als formatierten String zurück, oder eine entsprechende Meldung, wenn unter der Nummer keine Daten gefunden wurden.
+´´´
+module StudentData {
+    interface StudentData {
+        // hier ist noch die richtige Datenstruktur festzulegen
+    }
+    interface StudentDataArray {
+        // hier ist noch die richtige Datenstruktur festzulegen
+    }
+
+    var students: StudentDataArray = {};
+    var stop: boolean = false;
+
+    while (!stop) {
+        var action: string = prompt("Datensatz anlegen (n), abfragen(a) oder Programm beenden (s)\nn,a oder s eingeben");
+
+        switch (action) {
+            case "n":
+            case "N":
+                var input: string = prompt("Eingabe (jeweils mit Komma getrennt) von\nMatrikelnummer, Name, Vorname, Alter, Geschlecht (0 oder 1) und Kommentar");
+                alert(saveData(input));
+                break;
+            case "a":
+            case "A":
+                var matrikel: number = parseInt(prompt("Eingabe Matrikelnummer"));
+                alert(queryData(matrikel));
+                break;
+            case "s":
+            case "S":
+                stop = true;
+        }
+    }
+
+    function saveData(_input: string): string {
+        return "Hier fehlt noch der richtige Code...";
+    }
+    function queryData(_matrikel: number): string {
+        return "Hier fehlt noch der richtige Code...";
+    }
+}
+´´´
 
 **Konzeption**
 
