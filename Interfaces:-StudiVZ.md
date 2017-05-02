@@ -5,7 +5,9 @@ Implementieren Sie eine rudimentäre Verwaltung von Studentendaten. Erweitern Si
 „queryData“ nimmt eine Matrikelnummer entgegen und liefert den darunter in students gefundenen Datensatz als formatierten String zurück, oder eine entsprechende Meldung, wenn unter der Nummer keine Daten gefunden wurden.
 
 **Konzeption**
+
 Finden Sie sinnvolle Namen und Datentypen der Informationen in StudentData. Setzen Sie sich mit der String-Methode „split“ auseinander, welche es ihnen leicht ermöglicht, die Eingabe des Nutzers zu verarbeiten. Skizzieren Sie die Algorithmen von „saveData“ und „queryData“.
 
 **Implementation**
+
 Kopieren Sie den Code aus der Aufgabenstellung und implementieren Sie die Strukturen und Algorithmen Ihres Konzeptes. Bis auf die return-Anweisungen bleibt der Code unverändert und wird nur an den betreffenden Stellen erweitert. Hinweis: „\n“ bewirkt einen Zeilenumbruch in einem Alert- oder Prompt-Popup.
