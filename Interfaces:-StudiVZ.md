@@ -4,7 +4,7 @@ Implementieren Sie eine rudimentäre Verwaltung von Studentendaten. Erweitern Si
 
 „queryData“ nimmt eine Matrikelnummer entgegen und liefert den darunter in students gefundenen Datensatz als formatierten String zurück, oder eine entsprechende Meldung, wenn unter der Nummer keine Daten gefunden wurden.
 
-´´´
+```
 namespace StudiVZ {
     interface StudentData {
         // hier ist noch die richtige Datenstruktur festzulegen
@@ -39,7 +39,7 @@ namespace StudiVZ {
         return "Hier fehlt noch der richtige Code...";
     }
 }
-´´´
+```
 
 **Konzeption**
 
