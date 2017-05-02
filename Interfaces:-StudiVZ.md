@@ -8,11 +8,7 @@ module StudentData {
     interface StudentData {
         // hier ist noch die richtige Datenstruktur festzulegen
     }
-    interface StudentDataArray {
-        // hier ist noch die richtige Datenstruktur festzulegen
-    }
-
-    var students: StudentDataArray = {};
+    var students: StudentData[] = [];
     var stop: boolean = false;
 
     while (!stop) {
