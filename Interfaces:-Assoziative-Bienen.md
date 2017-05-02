@@ -1,1 +1,1 @@
-asdvpomsdv
+Refaktorieren Sie den Code der Blumenwiese derart, dass die für Darstellung und Animation der Bienen erforderlichen Daten als heterogene assoziative Arrays definiert sind, welche wiederum in einem simplen Array verwaltet werden. Ergänzen Sie die Struktur um zwei weitere Informationen unterschiedlicher Datentypen, welche die Darstellung oder das Verhalten der Bienen modifizieren.
