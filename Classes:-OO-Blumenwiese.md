@@ -6,4 +6,5 @@ Implementieren Sie die Methoden zum Zeichnen und Bewegen als Objektmethoden in d
 Erstellen Sie für jede Klasse ein kleines Blockdiagramm, in dem Sie den Namen der Klasse, alle erforderlichen Attribute mit Datentypen und die Methoden mit Typ des Rückgabewertes und ggf. der Parameterliste eintragen
 
 **Produktion**
+
 Implementieren Sie die Klassen in eigenen Dateien und entfernen Sie den nun überflüssigen Code aus dem Hauptprogramm. Hauptprogramm und Klassen sollen zum gleichen Namespace gehören. Die Blumenwiese soll danach auf einer höheren technischen Ebene funktionieren wie zuvor.
