@@ -16,3 +16,5 @@
 
 [[Aufgabe 6a: Assoziative Bienen| Interfaces: Assoziative Bienen]]
 [[Aufgabe 6b: StudiVZ| Interfaces: StudiVZ]]
+
+[[Aufgabe 7: OO-Blumenwiese| Classes: OO-Blumenwiese]]
