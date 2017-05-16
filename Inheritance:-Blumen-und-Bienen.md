@@ -6,5 +6,5 @@ Entwerfen Sie zudem eine Klasse für Honigbienen, welche die einfache Biene erwe
 Zeichnen Sie ein vollständiges Klassendiagramm aller ihrer Klassen inklusive Vererbungsrelationen. Erstellen Sie zudem ein Aktivitätsdiagramm für die Bewegungsmethode der Honigbienen. Studieren Sie zunächst den Code aus der Vorlesung, der nachträglich erweitert wurde.
 
 **Bonusaufgabe**
-Erweitern Sie die Honigbienenklasse um eine Information zu ihrem Nektarfüllstand und um eine Job-Information, die angibt, ob die Biene gerade zu einer Blume fliegt, Nektar tankt, zum Bienenkorb zurückfliegt oder sich dort übergibt. Implementieren Sie ein entsprechend komplexes Verhalten, so dass die Instanzen der Klasse das Honigsammeln darstellen und an den Blüten sowie am Bienenkorb verharren um den Füllstand langsam zu ändern.
+Erweitern Sie die Honigbienenklasse um eine Information zu ihrem Nektarfüllstand und um eine Job-Information, die angibt, was die Biene gerade tut. Sie soll zu einer zufällig gewählten Blume fliegen, dort Nektar tanken, zum Bienenkorb zurückfliegen und sich dort übergeben. Implementieren Sie ein entsprechend komplexes Verhalten, so dass die Instanzen der Klasse dieses Honigsammeln darstellen und an den Blüten sowie am Bienenkorb verharren um den Füllstand langsam zu ändern.
 
