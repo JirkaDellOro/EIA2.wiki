@@ -18,3 +18,5 @@
 [[Aufgabe 6b: StudiVZ| Interfaces: StudiVZ]]
 
 [[Aufgabe 7: OO-Blumenwiese| Classes: OO-Blumenwiese]]
+
+[[Aufgabe 8: Inheritance| Inheritance: Blumen und Bienen]]
