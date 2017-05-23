@@ -8,6 +8,7 @@ Das Formular wird teilweise dynamisch per TS/JS aufgebaut. Die erforderlichen Da
 
 **Konzeption**
 
-Da der kommende Donnerstag ein Feiertag ist, steht mehr Zeit für die Konzeption zur Verfügung. Skizzieren Sie das Erscheinungsbild der Seite und achten Sie darauf, dass es sowohl für Desktopgeräte wie auch für Smartphones verwendbar ist. Erstellen Sie Ablaufdiagramme für die dynamische Generierung des Formulars sowie für die Interaktionen und die Anzeige der Zusammenfassung. Da nur bereits existierende DOM- und JS-Klassen genutzt werden, ist ein Klassendiagramm nicht erforderlich. Termin für die Abgabe eines soliden Konzeptes ist Sonntag der 28.5.
+Da der kommende Donnerstag ein Feiertag ist, steht mehr Zeit für die Konzeption zur Verfügung. Skizzieren Sie das Erscheinungsbild der Seite und achten Sie darauf, dass es sowohl für Desktopgeräte wie auch für Smartphones verwendbar ist. Erstellen Sie Ablaufdiagramme für die dynamische Generierung des Formulars sowie für die Interaktionen und die Anzeige der Zusammenfassung. Da nur bereits existierende DOM- und JS-Klassen genutzt werden, ist ein Klassendiagramm nicht erforderlich. Das Konzept bildet diesmal den Kern der Aufgabe, da die Umsetzung recht trivial sein sollte. Termin für die Abgabe eines soliden Konzeptes ist Sonntag der 28.5. 
 
 **Produktion**
+Bis zum Donnerstag, 1.6., sollte die Seite dann lauffähig umgesetzt sein, so dass wir im Praktikum noch Detailprobleme klären und lösen können.
