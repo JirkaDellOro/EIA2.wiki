@@ -1,0 +1,3 @@
+Es wird langsam Sommer in Furtwangen, dabei können die Temperaturen ohne weiteres auch einmal über 20°C steigen. Da ist dringend Erfrischung angesagt was zu einer besonderen Geschäftsidee führt: der Online-Eisdealer! Kunden können sich ein Eis konfigurieren und nach Hause liefern lassen.
+
+Entwickeln Sie ein Online-Formular für den Eisdealer. Dabei stehen den Kunden eine große Auswahl an Eissorten zur Verfügung, ebenso wie unterschiedliche Zusätze wie Sahne, Soßen, Streusel und Darreichungsformen wie Waffel und Becher.
