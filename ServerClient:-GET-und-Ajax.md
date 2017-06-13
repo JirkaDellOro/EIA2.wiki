@@ -1,4 +1,4 @@
-Der Code aus der Vorlesung wurde wie angekündigt vervollständig und noch etwas erweitert. Bevor Sie ihn nutzen, um eine Datenübertragung zwischen dem Eisdealer-Formular und ihrem Server zu implementieren, sollten Sie ihn sorgfältig studieren. Ziehen Sie sich hierzu den jüngsten Code aus den EIA2-Repositories zur Vorlesung EIA2-Code und EIA2-Node. Verändern sie den Code wie unten angegeben und beantworten sie dabei die gestellten Fragen beantworten. Nutzen Sie hierzu ausgiebig die in der Mindmap referenzierten Dokumentationen. Kern dieser Aufgabe ist die eigene Recherche mit Quellen.
+Der Code aus der Vorlesung wurde wie angekündigt vervollständig und noch etwas erweitert. Bevor Sie ihn nutzen, um eine Datenübertragung zwischen dem Eisdealer-Formular und ihrem Server zu implementieren, sollten Sie ihn sorgfältig studieren. Ziehen Sie sich hierzu den jüngsten Code aus den EIA2-Repositories zur Vorlesung EIA2-Code und EIA2-Node. Verändern sie den Code wie unten angegeben und beantworten sie dabei die gestellten Fragen beantworten. Nutzen Sie hierzu ausgiebig die in der Mindmap referenzierten Dokumentationen. Kern dieser Aufgabe ist die eigene Recherche mit Hilfe der Quellen.
 
 ## 1. Vorbereitung
 1. Das Interface AssocStringString beschreibt ein sogenanntes homogenes assoziatives Array. Was bedeutet dies und was ist der Unterschied zu den heterogenen, die Sie bereits kennen?
@@ -11,7 +11,14 @@ Der Code aus der Vorlesung wurde wie angekündigt vervollständig und noch etwas
 1. Passen Sie die Requestlistenerfunktion so an, dass die Query-Daten nicht nur im Terminal, sondern auch in der Response erscheinen. Prüfen Sie das Ergebnis.  
 ## 3. Externe Implementation
 1. Implementieren Sie den Code auf Heroku und Github-Pages. Prüfen Sie die Lauffähigkeit auf diesen Remotesystemen. Beachten Sie, dass hierzu die Eigenschaft action des Formulars angepasst werden muss. Am einfachsten halten Sie - wie schon vorgesehen - zwei Versionen, die sie wechselseitig auskommentieren.  
-##  
+## 4. Ajax
+1. Zurück auf Ihrem lokalen Rechner, aktivieren Sie das Skript und das untere Fieldset in SendData.html und beobachten Sie, was nun passiert, wenn Sie auf die Farbfelder klicken.
+1. Untersuchen Sie den Code in SendData.ts und beschreiben Sie die einzelnen Funktionen.
+1. Was macht die Klasse XMLHttpRequest bzw. deren Objekte?
+1. Was bedeutet Ajax?  
+
+
+
 
 
 
