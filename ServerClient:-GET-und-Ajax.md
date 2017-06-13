@@ -1,4 +1,4 @@
-Der Code aus der Vorlesung wurde wie angekündigt vervollständig und noch etwas erweitert. Bevor Sie ihn nutzen, um eine Datenübertragung zwischen dem Eisdealer-Formular und ihrem Server zu implementieren, sollten Sie ihn sorgfältig studieren. Ziehen Sie sich hierzu den jüngsten Code aus den EIA2-Repositories zur Vorlesung EIA2-Code und EIA2-Node. Verändern sie den Code wie unten angegeben und beantworten sie dabei die gestellten Fragen beantworten. Nutzen Sie hierzu ausgiebig die in der Mindmap referenzierten Dokumentationen. Kern dieser Aufgabe ist die eigene Recherche mit Hilfe der Quellen.
+Der Code aus der Vorlesung wurde wie angekündigt vervollständig und noch etwas erweitert. Bevor Sie ihn nutzen, um eine Datenübertragung zwischen dem Eisdealer-Formular und ihrem Server zu implementieren, sollten Sie ihn sorgfältig studieren. Ziehen Sie sich hierzu den jüngsten Code aus den EIA2-Repositories zur Vorlesung EIA2-Code und EIA2-Node. Verändern sie den Code wie unten angegeben und beantworten sie dabei die gestellten Fragen beantworten. Nutzen Sie hierzu ausgiebig die in der Mindmap referenzierten Dokumentationen. Kern dieser Aufgabe ist die eigene Recherche mit Hilfe der Quellen, der Nachweis ist ein Dokument mit den Antworten und Beschreibungen, welches statt des Konzeptes bis Sonntag zu erstellen und über den Steckbrief zu verlinken ist.
 
 ## 1. Vorbereitung
 1. Das Interface AssocStringString beschreibt ein sogenanntes homogenes assoziatives Array. Was bedeutet dies und was ist der Unterschied zu den heterogenen, die Sie bereits kennen?
@@ -16,6 +16,10 @@ Der Code aus der Vorlesung wurde wie angekündigt vervollständig und noch etwas
 1. Untersuchen Sie den Code in SendData.ts und beschreiben Sie die einzelnen Funktionen.
 1. Was macht die Klasse XMLHttpRequest bzw. deren Objekte?
 1. Was bedeutet Ajax?  
+## 5. Remote-Eisdealer
+1. Erweitern Sie schließlich Ihr Eisdealer-Formular um einen entsprechenden Form-Tag und erstellen Sie eine App auf Heroku, welche die Daten des Formulars entgegen nimmt, und eine wohlformulierte Antwort als Bestätigung an den User zurück schickt. Darin werden die wichtigsten Bestellinformationen wiederholt.
+1. Stellen Sie Ihr Bestellformular über einen Steckbrieflink zur Verfügung und verlinken Sie auch das Repository mit der Heroku-App
+1. Wer möchte, kann sich gerne an einer Ajax-Variante versuchen!
 
 
 
