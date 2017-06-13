@@ -2,5 +2,6 @@ Der Code aus der Vorlesung wurde wie angekündigt vervollständig und noch etwas
 
 1. Das Interface AssocStringString beschreibt ein sogenanntes homogenes assoziatives Array. Was bedeutet dies und was ist der Unterschied zu den heterogenen, die Sie bereits kennen?
 1. Was geschieht in Zeile 27 von NodeTest.ts  
-`let query: AssocStringString = Url.parse(_request.url, true).query;`
-1. asv
+`let query: AssocStringString = Url.parse(_request.url, true).query;` ?
+1. Die for-in-Schleife in Zeile 30 ist ein neues Konstrukt, wie arbeitet sie?
+1. sav
