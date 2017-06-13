@@ -8,7 +8,10 @@ Der Code aus der Vorlesung wurde wie angekündigt vervollständig und noch etwas
 1. Was bewirkt die Header-Information "Access-Control-Allow-Origin"?  
 ## 2. Lokale Implementation
 1. Übertragen Sie den Code in Ihre Projekte und lassen Sie ihn auf Ihrem Rechner laufen. Experimentieren Sie mit der Datenübertragung zum Localhost und beobachten Sie die Terminalausgaben. Verschicken Sie Daten mit dem Formular in SendData.html
-1. Passen Sie die Requestlistenerfunktion so an, dass die Query-Daten nicht nur im Terminal, sondern auch in der Response erscheinen. Prüfen Sie das Ergebnis.
+1. Passen Sie die Requestlistenerfunktion so an, dass die Query-Daten nicht nur im Terminal, sondern auch in der Response erscheinen. Prüfen Sie das Ergebnis.  
+## 3. Externe Implementation
+1. Implementieren Sie den Code auf Heroku und Github-Pages. Prüfen Sie die Lauffähigkeit auf diesen Remotesystemen. Beachten Sie, dass hierzu die Eigenschaft action des Formulars angepasst werden muss. Am einfachsten halten Sie - wie schon vorgesehen - zwei Versionen, die sie wechselseitig auskommentieren.  
+##  
 
 
 
