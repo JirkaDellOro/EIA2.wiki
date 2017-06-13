@@ -6,9 +6,10 @@ Der Code aus der Vorlesung wurde wie angekündigt vervollständig und noch etwas
 `let query: AssocStringString = Url.parse(_request.url, true).query;`
 1. Die for-in-Schleife in Zeile 30 ist ein Ihnen wahrscheinlich unbekanntes Konstrukt, wie arbeitet sie?
 1. Was bewirkt die Header-Information "Access-Control-Allow-Origin"?  
-
 ## 2. Lokale Implementation
-1. Übertragen Sie den Code in Ihre Projekte und lassen Sie ihn auf Ihrem Rechner laufen. Experimentieren Sie mit der Datenübertragung zum Localhost.
-a. Passen Sie die Server-Response so an, dass die Query-Daten nicht nur in der Console, sondern auch in der Response erscheinen.
+1. Übertragen Sie den Code in Ihre Projekte und lassen Sie ihn auf Ihrem Rechner laufen. Experimentieren Sie mit der Datenübertragung zum Localhost und beobachten Sie die Terminalausgaben. Verschicken Sie Daten mit dem Formular in SendData.html
+1. Passen Sie die Requestlistenerfunktion so an, dass die Query-Daten nicht nur im Terminal, sondern auch in der Response erscheinen. Prüfen Sie das Ergebnis.
+
+
 
 
