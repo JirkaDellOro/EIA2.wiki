@@ -1,13 +1,13 @@
 Gehen Sie bei der Konzeption und Produktion der Abschlussarbeit folgendermaßen vor:
 * Hilfe
-  * Nutzen Sie weiter Github um mit Ihren Betreuern zu kommunizieren. Wir stehen bereit und freuen uns, helfen zu können.
+  * Nutzen Sie weiter Github um mit Ihren Betreuern zu kommunizieren. Wir stehen bereit und freuen uns, helfen zu können. Dies gilt für die Konzeption ebenso wie für die Produktion.
   * Stellen Sie dabei sicher, dass sie die aktuellen Daten leicht zugänglich gemacht haben. Versehen Sie die Anfrage gleich mit allen erforderlichen Links, so dass wir nicht suchen und raten müssen.
   * Wenn wir Pull-Requests erstellen, 'mergen' Sie diese nicht gleich in ihr Repository, sondern schauen Sie sich die Änderungen an. Möglicherweise hinterlassen wir nur unformatierte Kommentare, die mit der Codesyntax inkompatibel sind. Sofern das mergen angebracht ist, werden wir das explizit mitteilen.
 * Funktionale Analyse
   * Beschäftigen Sie sich zunächst noch nicht mit der Frage, wie Sie ihr Konzept umsetzen wollen, sondern nur damit, welches Erlebnis der Nutzer haben soll und wie er mit der Anwendung interagiert.
   * Überlegen Sie auch, wie gegebenenfalls Objekte untereinander interagieren, und unter welchen Bedingungen bestimmte
 Interaktionen nicht möglich sind.
-  * Verfassen Sie eine detaillierten Beschreibung von Aufbau und Ablauf aus Sicht des Nutzers, sowie der Interaktionsmöglichkeiten und deren Auswirkungen sowie der Restriktionen.
+  * Verfassen Sie eine detaillierten Beschreibung von Aufbau und Ablauf aus Sicht des Nutzers, sowie der Interaktionsmöglichkeiten und deren Auswirkungen sowie der Restriktionen. Hier können Sie gerne schon Aktivitätsdiagramme nutzen, welche den Zusammenhang zwischen Nutzeraktivität und Anwendungsreaktion darstellen.
   * Unterstützen Sie diese Beschreibung mit mehreren Skizzen, gerne handgezeichnet.
   * Listen Sie dann schematisch und knapp sämtliche Nutzerinteraktionen und die zugehörige Reaktion des Systems auf.  
 * Technische Analyse
@@ -20,8 +20,15 @@ verlieren.
   * Leiten Sie ggf. ein Klassendiagramm ab, in dem die Klassen mit Objekteigenschaften und -methoden knapp beschrieben sind. Sofern es sinnvoll erscheint, nutzen Sie die Möglichkeit Klassen zu erweitern, also Subklassen zu erstellen.
 * Produktion
   * Implementieren Sie Ihre Abschlussarbeit syntaktisch korrekt gemäß Ihrer technischen Analyse und nach den festgelegten Stil-Regeln.
-Neben dem üblichen Link auf die Anwendung im Steckbrief stellen Sie
-auch ihr gesamtes Projekt inklusive aller erforderlichen Dateien, also
-auch Bild- und Audiodaten, dem Konzept und der technischen Analyse als
-gepacktes Archiv zum Download zur Verfügung.
+* Abgabe
+  * Platzieren Sie wie üblich einen Link auf die fertige und lauffähige Anwendung im Steckbrief
+  * Stellen Sie zudem auf diese Art auch ein gepacktes Archiv zur Verfügung, welches folgende Daten enthält
+    * Das Konzept gegliedert als funktionale und technische Analyse als ein wohlformatiertes PDF-Dokument
+    * Die Projektordner inklusive aller erforderlichen Dateien, also auch Bild- und Audiodaten
+    * Eine kurze Anleitung zur Installation der Anwendung
+    * Eine kurze Anleitung zur Interaktion mit der Anwendung
+    * Sofern Sie eine spielerische Anwendung erstellt haben, die Sie sich bei der Ausstellung "GameZone" am Tag der Medien vorstellen können, ergänzen Sie folgendes
+      * asdv
+
+
 Wir freuen uns auf spannende Apps von Ihnen
