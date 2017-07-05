@@ -6,7 +6,7 @@ Interaktionen nicht möglich sind.
   * Verfassen Sie eine detaillierten Beschreibung von Aufbau und Ablauf aus Sicht des Nutzers, sowie der Interaktionsmöglichkeiten und deren Auswirkungen sowie der Restriktionen.
   * Unterstützen Sie diese Beschreibung mit mehreren Skizzen, gerne handgezeichnet.
   * Listen Sie dann schematisch und knapp sämtliche Nutzerinteraktionen und die zugehörige Reaktion des Systems auf.  
-*Technische Analyse
+* Technische Analyse
   * Überlegen Sie nun, wie Ihre Anwendung umgesetzt werden könnte. Höchstwahrscheinlich werden Sie dies nicht sofort von Anfang bis Ende durchdenken und niederschreiben können.
   * Erstellen Sie daher Aktivitätsdiagramme auf verschiedenen Detailebenen.
   * Meist empfiehlt es sich, zuerst einen groben Ablauf darzustellen, um Teilaspekte zu identifizieren. Erstellen Sie dann für die Teilprobleme wieder Aktivitätsdiagramme. So wandert ihr Fokus von „wie setzte ich die Anwendung um?“ zu „wie setze ich diesen Teil oder diesen Aspekt der Anwendung um?“. 
