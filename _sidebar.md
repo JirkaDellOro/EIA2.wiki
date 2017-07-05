@@ -26,3 +26,6 @@
 [[Aufgabe 10: ClientServer| ClientServer: GET und Ajax]]
 
 [[Aufgabe 11: Database | Database: Suche in StudiVZ]]
+
+[[Abschluss, Alternative 1: Eisdealer reloaded | Abschluss: Eisdealer reloaded]]  
+[[Abschluss, Alternative 1: Eisdealer reloaded | Abschluss: Eisdealer reloaded]]
