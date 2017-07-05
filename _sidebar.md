@@ -27,7 +27,7 @@
 
 [[Aufgabe 11: Database | Database: Suche in StudiVZ]]
 
-Abschlussarbeit
-* [[Alternative 1: Eisdealer reloaded | Abschluss: Eisdealer reloaded]]  
+**Abschlussarbeit**
+* [[Alternative 1: Eisdealer | Abschluss: Eisdealer reloaded]]  
 * [[Alternative 2: Freie Arbeit | Abschluss: Freie Arbeit]]  
-* [[Hinweis | Hinweise: Abschlussarbeit]]
+* [[Hinweise | Hinweise: Abschlussarbeit]]
