@@ -7,5 +7,7 @@ erzielen kann
 * Zudem muss
   * eine grafische Ausgabe auf dem Canvas erfolgen und der Programmcode muss objektorientiert mit Hilfe darin definierter Klassen arbeiten
   * oder / und
-  * die Anwendung sinnvoll mit einer Datenbank arbeiten, welche ebenso wie die Anwendung selbst in der 'Cloud' gehalten ist.
+  * die Anwendung sinnvoll mit einer Datenbank arbeiten, welche ebenso wie die Anwendung selbst in der 'Cloud' gehalten ist.  
+
+Beachten Sie die [[Hinweise zur Abschlussarbeit | Hinweise: Abschlussarbeit]]
 
