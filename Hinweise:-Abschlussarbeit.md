@@ -20,6 +20,7 @@ verlieren.
   * Leiten Sie ggf. ein Klassendiagramm ab, in dem die Klassen mit Objekteigenschaften und -methoden knapp beschrieben sind. Sofern es sinnvoll erscheint, nutzen Sie die Möglichkeit Klassen zu erweitern, also Subklassen zu erstellen.
 * Produktion
   * Implementieren Sie Ihre Abschlussarbeit syntaktisch korrekt gemäß Ihrer technischen Analyse und nach den festgelegten Stil-Regeln.
+  * Testen Sie die Applikation regelmäßig, ausgiebig und frühzeitig. Lassen Sie auch andere Personen testen um festzustellen, ob die Anwendung bedienbar und fehlertolerant ist.
 * Abgabe
   * Platzieren Sie wie üblich einen Link auf die fertige und lauffähige Anwendung im Steckbrief
   * Stellen Sie zudem auf diese Art auch ein gepacktes Archiv zur Verfügung, welches folgende Daten enthält
@@ -28,7 +29,15 @@ verlieren.
     * Eine kurze Anleitung zur Installation der Anwendung
     * Eine kurze Anleitung zur Interaktion mit der Anwendung
     * Sofern Sie eine spielerische Anwendung erstellt haben, die Sie sich bei der Ausstellung "GameZone" am Tag der Medien vorstellen können, ergänzen Sie folgendes
-      * asdv
+      * Einen Ordner mit zwei Screenshots der laufenden Applikation in den Größen 250x100 und 1920x400 pixel sowie ein Textdokument mit den Informationen
+        * Titel
+        * Autor
+        * Jahr
+        * Semester
+        * Studiengang
+        * Untertitel (max 40 Zeichen), der Spieler zum Spielen animiert
+        * Kurzbeschreibung (max 250 Zeichen), die kurz erklärt wie zu spielen ist
+        * Erklärung, dass die Fakultät Digitale Medien die Anwendung bei Veranstaltungen, insbesondere am Tag der Medien, mit einem expliziten Verweis auf den Autor, vorführen darf.
 
 
 Wir freuen uns auf spannende Apps von Ihnen
