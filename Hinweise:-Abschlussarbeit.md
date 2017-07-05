@@ -1,11 +1,11 @@
 Gehen Sie bei der Konzeption und Produktion der Abschlussarbeit folgendermaßen vor:
-  * Funktionale Analyse
+* Funktionale Analyse
   * Beschäftigen Sie sich zunächst noch nicht mit der Frage, wie Sie ihr Konzept umsetzen wollen, sondern nur damit, welches Erlebnis der Nutzer haben soll und wie er mit der Anwendung interagiert.
   * Überlegen Sie auch, wie gegebenenfalls Objekte untereinander interagieren, und unter welchen Bedingungen bestimmte
 Interaktionen nicht möglich sind.
   * Verfassen Sie eine detaillierten Beschreibung von Aufbau und Ablauf aus Sicht des Nutzers, sowie der Interaktionsmöglichkeiten und deren Auswirkungen sowie der Restriktionen.
   * Unterstützen Sie diese Beschreibung mit mehreren Skizzen, gerne handgezeichnet.
-  * Listen Sie dann schematisch und knapp sämtliche Nutzerinteraktionen und die zugehörige Reaktion des Systems auf.
+  * Listen Sie dann schematisch und knapp sämtliche Nutzerinteraktionen und die zugehörige Reaktion des Systems auf.  
 *Technische Analyse
   * Überlegen Sie nun, wie Ihre Anwendung umgesetzt werden könnte. Höchstwahrscheinlich werden Sie dies nicht sofort von Anfang bis Ende durchdenken und niederschreiben können.
   * Erstellen Sie daher Aktivitätsdiagramme auf verschiedenen Detailebenen.
