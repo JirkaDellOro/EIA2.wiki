@@ -5,6 +5,6 @@ erzielen kann
 * Es ist eine während des Programmverlaufs variable Anzahl von Objekten zu erkennen
 * Die Anwendung läuft im Browser auf Smartphones, Tablets und Desktopgeräten.
 * Zudem muss
- * eine grafische Ausgabe auf dem Canvas erfolgen und der Programmcode muss objektorientiert mit Hilfe eigener Klassen arbeiten
- * oder / und
- * die Anwendung sinnvoll mit einer Datenbank arbeiten, welche ebenso wie die Anwendung selbst in der 'Cloud' gehalten ist.
+  * eine grafische Ausgabe auf dem Canvas erfolgen und der Programmcode muss objektorientiert mit Hilfe eigener Klassen arbeiten
+  * oder / und
+  * die Anwendung sinnvoll mit einer Datenbank arbeiten, welche ebenso wie die Anwendung selbst in der 'Cloud' gehalten ist.
