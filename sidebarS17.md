@@ -4,7 +4,7 @@
 
 [[Aufgabe 1: Tracetable | Tracetable: Boxes]]
 
-[[Aufgabe 2a: Dynamic HTML | DynHTML: Sissa Ibn Dahir]]
+[[Aufgabe 2a: Dynamic HTML | DynHTML: Sissa Ibn Dahir]]  
 [[Aufgabe 2b: Activity Diagram | Activity Diagram]]
 
 [[Aufgabe 3a: Sissas Summe| Events: Sissas Summe]]  
