@@ -7,7 +7,7 @@
 [[Aufgabe 2a: Dynamic HTML | DynHTML: Sissa Ibn Dahir]]
 [[Aufgabe 2b: Activity Diagram | Activity Diagram]]
 
-[[Aufgabe 3a: Sissas Summe| Events: Sissas Summe]]
+[[Aufgabe 3a: Sissas Summe| Events: Sissas Summe]]  
 [[Aufgabe 3b: Mau-Mau| Events: Mau-Mau]]
 
 [[Aufgabe 4: Blumenwiese| Canvas: Blumenwiese]]
