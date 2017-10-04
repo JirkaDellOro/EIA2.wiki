@@ -28,14 +28,4 @@ Schreiben Sie sinnvolle Kommentare in Ihren Code und sparen Sie nicht daran! Sie
 ### §VII
 Beginnen Sie nicht erst im Praktikum mit der Arbeit, das ist zu spät! Planen Sie zu Hause und bereiten Sie den Code so weit es Ihnen möglich ist vor.
 ### §VIII
-Auf der Kursseite wird ein Feedbacksystem mit Ampeln gepflegt, welche fünf Stufen anzeigen können (Grün, Grün-Gelb, Gelb, Gelb-Rot, Rot). Ihre Ampel steht zu Beginn auf Grün und wird folgendermaßen geschaltet
-
-1. Konzept fehlt zum Praktikumstermin	→ 1/2 Stufe
-
-1. Lösung nicht rechtzeitig online 	→ 1 Stufe
-
-1. Lösung ist unzureichend 		→ 1/2 Stufe
-
-1. Lösung scheint ein Plagiat zu sein 	→ 1/2 Stufe
-
-Die Fälle 3 und 4 sind implizit mit der Aufforderung verbunden, ihre Arbeit im folgenden Praktikum vor dem Betreuer zu verteidigen. Sofern Sie dabei die erforderliche Kompetenz nachweisen können, wird die Ampel wieder eine halbe Stufe zurück geschaltet. Seien Sie bestrebt, ihre Ampel immer auf grün zu halten! Springt sie auf Rot, ist die Qualifikation für die Abschlussarbeit verloren.
+Auf der Kursseite wird ein Feedbacksystem mit Ampeln gepflegt, welche fünf Stufen anzeigen können (Grün, Grün-Gelb, Gelb, Gelb-Rot, Rot). Ihre Ampel steht zu Beginn auf Rot und muss zum Ende des Semesters auf Grün stehen. Hierzu ist das Semester unterteilt in 5 Phasen von je 3 Wochen. Die erste Phase dient der Vorbereitung. Dann folgen vier Interviewphasen, in denen sie jeweils nach einem prüfenden Gespräch mit dem Professor die Ampel eine Stufe herunter schalten können. Hierzu wird er mit Ihnen kurz Stichproben Ihrer Arbeit diskutieren. Stellen Sie sicher, dass alle bis zum Gespräch angefallenen Aufgaben inklusive der Konzepte erledigt und auf der Kursseite abrufbereit sind.
