@@ -1,4 +1,4 @@
-Elemente, die mehrfach im Bild verwendet werden können, sollen in Funktionen ausgelagert werden. Insbesondere die Bäume. Den Funktionen sollen beim Aufruf sinnvolle Parameterwerte übergeben werden, so dass die Funktion das betreffende Element an die übergebene Position zeichnet und gegebenenfalls aufgrund weiterer Parameter modifiziert.
+Elemente, die mehrfach im Bild verwendet werden können, sollen in Funktionen ausgelagert werden, insbesondere die Bäume. Den Funktionen sollen beim Aufruf sinnvolle Parameterwerte übergeben werden, so dass eine Funktion das betreffende Element an die übergebene Position zeichnet und gegebenenfalls aufgrund weiterer Parameter modifiziert.
 
 Zum Beispiel soll es für jeden Baumtyp eine Funktion geben, welche die gewünschte Position der Wurzel im Bild und gegebenenfalls weitere Parameter entgegen nimmt und den entsprechenden Baum an die übergebene Position zeichnet.
 
