@@ -2,4 +2,6 @@
 
 [[Aufgabe 0: Arbeitsfähigkeit | Start: Git, Github und Pages]]  
 
-[[Aufgabe 1: Skipiste| Canvas: Skipiste]]
+[[Aufgabe 1: Skipiste| Canvas: Skipiste]]  
+
+[[Aufgabe 2: Skipisten-Funktionen| Functions: Skipiste]]
