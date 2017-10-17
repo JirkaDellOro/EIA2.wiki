@@ -2,7 +2,7 @@ Elemente, die mehrfach im Bild verwendet werden können, sollen in Funktionen au
 
 Zum Beispiel soll es für jeden Baumtyp eine Funktion geben, welche die gewünschte Position der Wurzel im Bild und gegebenenfalls weitere Parameter entgegen nimmt und den entsprechenden Baum an die übergebene Position zeichnet.
 
-Das Konzept besteht diesmal vordringlich aus Zeichnungen, und zwar eine für die gesamte Landschaft und mehrere Zeichnungen für die Funktionen. Es muss zudem dargestellt werden, welche Parameter die Funktionen entgegen nehmen sollen und welche Bedeutung diese haben bzw. wie sie von der Funktion verarbeitet werden. Die Maße in Pixel müssen den Zeichnungen zu entnehmen sein, zeichnen Sie in passende Koordinatensysteme. Zeichnen Sie zudem erste Aktivitätsdiagramme.
+Das Konzept besteht diesmal vordringlich aus Zeichnungen, und zwar eine für die gesamte Landschaft und mehrere Zeichnungen für die Funktionen. Es muss zudem dargestellt werden, welche Parameter die Funktionen entgegen nehmen sollen und welche Bedeutung diese haben bzw. wie sie von der Funktion verarbeitet werden. Die Maße in Pixel müssen den Zeichnungen zu entnehmen sein, zeichnen Sie in passende Koordinatensysteme. Zeichnen Sie zudem erste Aktivitätsdiagramme zu den einzelnen Funktionen und der Gesamtfunktion, welche die Skipiste zeichnet.
 
 Stellen Sie sicher, dass ihre Konzepte ebenso auf Github geladen wurden und über den Steckbrief einsehbar sind.
 
