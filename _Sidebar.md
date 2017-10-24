@@ -5,3 +5,5 @@
 [[Aufgabe 1: Skipiste| Canvas: Skipiste]]  
 
 [[Aufgabe 2: Skipiste mit Funktionen| Functions: Skipiste]]
+
+[[Aufgabe 3: Schneegestöber| Animation: Schneegestöber]]
