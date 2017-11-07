@@ -1,0 +1,3 @@
+Die Struktur, die wir heute kennen gelernt haben, nennt man auch "Assoziatives Array". Dabei wird ein Wert nicht über einen Index referenziert, sondern über einen sogenannten Schlüssel, der z.B. x, y, color oder anders heißen kann.
+
+Refaktorieren Sie den Code der Skipiste derart, dass die für Darstellung und Animation der Skifahrer erforderlichen Daten als assoziative Arrays definiert sind, welche wiederum in einem simplen Array verwaltet werden. Ergänzen Sie die Struktur um weitere Informationen unterschiedlicher Datentypen, welche die Darstellung oder das Verhalten der Skifahrer modifizieren.
