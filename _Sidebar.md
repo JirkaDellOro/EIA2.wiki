@@ -9,3 +9,5 @@
 [[Aufgabe 3: Schneegestöber| Animation: Schneegestöber]]
 
 [[Aufgabe 4: Assoziative Skipiste| Interface: Assoziative Skipiste]]
+
+[[Aufgabe 5: Objektorientierte Skipiste| Classes: OO Skipiste]]
