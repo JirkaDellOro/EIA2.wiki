@@ -11,3 +11,5 @@
 [[Aufgabe 4: Assoziative Skipiste| Interface: Assoziative Skipiste]]
 
 [[Aufgabe 5: Objektorientierte Skipiste| Classes: OO Skipiste]]
+
+[[Aufgabe 5: Polymorphe Skipiste| Inheritance: Polymorphe Skipiste]]
