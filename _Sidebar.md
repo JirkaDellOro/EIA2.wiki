@@ -12,4 +12,4 @@
 
 [[Aufgabe 5: Objektorientierte Skipiste| Classes: OO Skipiste]]
 
-[[Aufgabe 5: Polymorphe Skipiste| Inheritance: Polymorphe Skipiste]]
+[[Aufgabe 6: Polymorphe Skipiste| Inheritance: Polymorphe Skipiste]]
