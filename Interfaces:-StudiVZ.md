@@ -51,5 +51,5 @@ Kopieren Sie den Code aus der Aufgabenstellung und implementieren Sie die Strukt
 
 **Hinweis**
 
-„\n“ bewirkt einen Zeilenumbruch in einem Alert- oder Prompt-Popup.  
-Die Funktion parseInt(...) wandelt einen String in eine Zahl.
+- „\n“ bewirkt einen Zeilenumbruch in einem Alert- oder Prompt-Popup.  
+- Die Funktion parseInt(...) wandelt einen String in eine Zahl.
