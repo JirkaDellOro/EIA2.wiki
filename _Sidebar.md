@@ -15,3 +15,5 @@
 [[Aufgabe 6: Polymorphe Skipiste| Inheritance: Polymorphe Skipiste]]
 
 [[Aufgabe 7: StudiVZ| Interfaces: StudiVZ]]
+
+[[Aufgabe 8: DynHTML RandomBoxes| DynHTML: RandomBoxes]]
