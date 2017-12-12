@@ -13,7 +13,9 @@
 [[Aufgabe 5: Objektorientierte Skipiste| Classes: OO Skipiste]]
 
 [[Aufgabe 6: Polymorphe Skipiste| Inheritance: Polymorphe Skipiste]]
-
+u
 [[Aufgabe 7: StudiVZ| Interfaces: StudiVZ]]
 
 [[Aufgabe 8: DynHTML RandomBoxes| DynHTML: RandomBoxes]]
+
+[[Aufgabe 9: DynHTML Erpresserbrief| DynHTML: Erpresserbrief]]
