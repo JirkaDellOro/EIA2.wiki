@@ -6,11 +6,11 @@ Bei erneutem Mausklick in einer zweiten Sektion der Seite erscheint dort an der 
 
 Um einen bereits erzeugten Buchstaben zu löschen, genügt es ihn bei gehaltener Alt-Taste anzuklicken.
 
-*Konzeption*
+**Konzeption**
 Zeichnen Sie zunächst einen Entwurf der Seite. Erstellen Sie Aktivitätsdiagramme für
 - die Erzeugung der Auswahlbuchstaben
 - die Auswahl eines Buchstabens (Signalempfang als Startknoten)
 - das Löschen eines bereits gesetzten Buchstabens (Signalempfang als Startknoten)
 
-*Programmierung*
+**Programmierung**
 Setzen Sie dann ihre Konzepte um. Nutzen Sie dabei in sinnvoller Weise HTML, CSS und TypeScript/Javascript
