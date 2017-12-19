@@ -16,9 +16,8 @@
 
 [[Aufgabe 7: StudiVZ| Interfaces: StudiVZ]]
 
-
 [[Aufgabe 8: DynHTML RandomBoxes| DynHTML: RandomBoxes]]
 
 [[Aufgabe 9: DynHTML Erpresserbrief| DynHTML: Erpresserbrief]]
 
-[[Aufgabe 10: Weihnachtsbaumkonfigurator| FormElements: Weihnachtsschmuck]]
+[[Aufgabe 10: Weihnachtsbaumkonfigurator| FormElements: Weihnachtsbaumkonfigurator]]
