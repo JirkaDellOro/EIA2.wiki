@@ -21,3 +21,5 @@
 [[Aufgabe 9: DynHTML Erpresserbrief| DynHTML: Erpresserbrief]]
 
 [[Aufgabe 10: Weihnachtsbaumkonfigurator| FormElements: Weihnachtsbaumkonfigurator]]
+
+[[Aufgabe 11: Weihnachtsbaumkonfigurator Remote| Server: GET und Ajax]]
