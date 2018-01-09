@@ -22,4 +22,4 @@
 
 [[Aufgabe 10: Weihnachtsbaumkonfigurator| FormElements: Weihnachtsbaumkonfigurator]]
 
-[[Aufgabe 11: Weihnachtsbaumkonfigurator Remote| Server: GET und Ajax]]
+[[Aufgabe 11: Weihnachtsbaumkonfigurator Remote| ClientServer: GET und Ajax]]
