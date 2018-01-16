@@ -17,4 +17,5 @@
   * user
   * passwort
   * datenbank-adresse  
+
 so dass der Inhalt der Datenbank beim Anklicken des Links angezeigt wird.
