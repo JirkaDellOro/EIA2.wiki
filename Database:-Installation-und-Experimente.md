@@ -14,7 +14,7 @@
 * Kreieren Sie einen User für diese Datenbank
 ## 4.Zugang
 * Platzieren Sie einen Link in Ihrem Steckbrief auf die Web-Anwendung "...(folgt, muss ich noch basteln [Anm. del])..." und mit den query-Informationen:
- * user
- * passwort
- * datenbank-adresse
+  * user
+  * passwort
+  * datenbank-adresse
 so dass der Inhalt der Datenbank beim Anklicken des Links angezeigt wird.
