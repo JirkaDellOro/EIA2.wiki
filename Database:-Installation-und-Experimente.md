@@ -1,13 +1,13 @@
-# Lokale Installation
+1. Lokale Installation
 * Installieren Sie MongoDB auf Ihrem Rechner. 
 * Erstellen Sie ein Verzeichnis für Ihre lokale Datenbank in Ihrem EIA2-Node Projekt. 
 * Starten Sie aus dem Terminal mongod und weisen Sie den neuen Ordner als Pfad für die Datenbank aus.
-# Erste Schritte
+2. Erste Schritte
 * Starten Sie die Mongo-Shell in der Systemkonsole (das Terminal in Eclipse akzeptiert möglicherweise keine geschweiften Klammern)
 * Experimentieren Sie mit den Shell-Befehlen, die in der MindMap angegeben sind
 * Erstellen Sie mehrere Dokumente in einer Collection einer Datenbank Ihrer Wahl
 * Recherchieren Sie nach einem Befehl zum Löschen eines Dokumentes und wenden Sie ihn an
-# Remote Datenbank
+3. Remote Datenbank
 * Melden Sie sich bei mLab an
 * Erstellen Sie dort eine Datenbank
 * Experimentieren Sie auch hier mit Collections und Dokumenten, erstellen, manipulieren und löschen Sie mehrere davon
