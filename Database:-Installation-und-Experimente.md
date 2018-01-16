@@ -4,4 +4,17 @@
 * Starten Sie aus dem Terminal mongod und weisen Sie den neuen Ordner als Pfad für die Datenbank aus.
 # Erste Schritte
 * Starten Sie die Mongo-Shell in der Systemkonsole (das Terminal in Eclipse akzeptiert möglicherweise keine geschweiften Klammern)
-*
+* Experimentieren Sie mit den Shell-Befehlen, die in der MindMap angegeben sind
+* Erstellen Sie mehrere Dokumente in einer Collection einer Datenbank Ihrer Wahl
+* Recherchieren Sie nach einem Befehl zum Löschen eines Dokumentes und wenden Sie ihn an
+# Remote Datenbank
+* Melden Sie sich bei mLab an
+* Erstellen Sie dort eine Datenbank
+* Experimentieren Sie auch hier mit Collections und Dokumenten, erstellen, manipulieren und löschen Sie mehrere davon
+* Kreieren Sie einen User für diese Datenbank
+# Zugang
+* Platzieren Sie einen Link in Ihrem Steckbrief auf die Web-Anwendung "..." und mit den query-Informationen:
+** user
+** passwort
+** datenbank-adresse
+so dass der Inhalt der Datenbank beim Anklicken des Links angezeigt wird.
