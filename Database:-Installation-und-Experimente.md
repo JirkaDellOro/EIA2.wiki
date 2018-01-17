@@ -13,9 +13,4 @@
 * Experimentieren Sie auch hier mit Collections und Dokumenten, erstellen, manipulieren und löschen Sie mehrere davon
 * Kreieren Sie einen User für diese Datenbank
 ## 4.Zugang
-* Platzieren Sie einen Link in Ihrem Steckbrief auf die Web-Anwendung "...(folgt, muss ich noch basteln [Anm. del])..." und mit den query-Informationen:
-  * user
-  * passwort
-  * datenbank-adresse  
-
-so dass der Inhalt der Datenbank beim Anklicken des Links angezeigt wird.
+* Platzieren Sie einen Link in Ihrem Steckbrief auf die Web-Anwendung https://mongodbrowser.herokuapp.com/ und ergänzen sie diesen um die richtigen Query-Parameter, so dass der Inhalt einer gut gefüllten Collection Ihrer mLab-Datenbank beim Anklicken des Links angezeigt wird.
