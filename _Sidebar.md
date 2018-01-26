@@ -26,4 +26,4 @@
 
 [[Aufgabe 12: Datenbankexperimente| Database: Installation und Experimente]]
 
-[[Aufgabe 13: StudiVZ| Interfaces: StudiVZ]]
+[[Aufgabe 13: StudiVZ-Suche| Database: Suche in StudiVZ]]
