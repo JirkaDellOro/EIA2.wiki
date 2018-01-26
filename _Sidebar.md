@@ -25,3 +25,5 @@
 [[Aufgabe 11: Weihnachtsbaumkonfigurator Remote| ClientServer: GET und Ajax]]
 
 [[Aufgabe 12: Datenbankexperimente| Database: Installation und Experimente]]
+
+[[Aufgabe 13: StudiVZ| Interfaces: StudiVZ]]
