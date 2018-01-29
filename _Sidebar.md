@@ -27,3 +27,5 @@
 [[Aufgabe 12: Datenbankexperimente| Database: Installation und Experimente]]
 
 [[Aufgabe 13: StudiVZ-Suche| Database: Suche in StudiVZ]]
+
+[[Abschlussarbeit: Freie Arbeit| Abschluss: Freie Arbeit]]
