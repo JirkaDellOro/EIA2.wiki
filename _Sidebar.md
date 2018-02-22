@@ -28,4 +28,4 @@
 
 [[Aufgabe 13: StudiVZ-Suche| Database: Suche in StudiVZ]]
 
-[[Abschlussarbeit: Freie Arbeit| Abschluss: Freie Arbeit]]
+[[Abschluss: Freie Arbeit| Abschluss: Freie Arbeit]]
