@@ -34,3 +34,5 @@ Auf der Kursseite wird ein Feedbacksystem mit Ampeln gepflegt, welche fünf Stuf
 1. Lösung ist unzureichend 		→ 1/2 Stufe
 1. Lösung scheint ein Plagiat zu sein 	→ 1/2 Stufe
 Die Fälle 3 und 4 sind implizit mit der Aufforderung verbunden, ihre Arbeit im folgenden Praktikum vor dem Betreuer zu verteidigen. Sofern Sie dabei die erforderliche Kompetenz nachweisen können, wird die Ampel wieder eine halbe Stufe zurück geschaltet. Seien Sie bestrebt, ihre Ampel immer auf grün zu halten! Springt sie auf Rot, ist die Qualifikation für die Abschlussarbeit verloren.
+### Achtung
+Im Praktikum ist ausschließlich die aktuelle Aufgabe Thema. Sofern Sie die Arbeit des vorangegangenen Praktikums verteidigen müssen, bereiten Sie sich im Vorfeld darauf vor, nicht während der Praktikumszeit! Nutzen Sie die Issues!
