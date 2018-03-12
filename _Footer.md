@@ -1,1 +1,1 @@
-Prof. Jirka Dell'Oro-Friedl, HFU 2017
+Prof. Jirka Dell'Oro-Friedl, HFU 2018
