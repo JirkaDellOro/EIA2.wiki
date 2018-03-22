@@ -9,8 +9,7 @@ Wenn Sie diese Aufgabe vollständig und korrekt erledigt haben, verfügen Sie ü
 - eine Datei README.MD und tslint.json in Ihrem EIA2-Projekt und dessen Repositories, parallel dazu einen Ordner für Aufgabe 0 und darin Ihre Lösung für die kleine interaktive Website.
 - je einen Link zu Ihrem EIA2-Repository, zur Userpage und zu Ihrer Lösung in der Projectpage im Steckbrief, sowie einen Link zur Lösung auf der Userpage  
 Alle Repositories, Pages und der Workspace sind synchronisiert
-
-
+## Aufgabe
 ### 1. Installation
 - Installieren Sie die vorgegebene Version von Eclipse, sowie Node, TypeScript und den Linter auf ihrem Arbeitssystem, einem Stick oder einem anderen Medium
 ### 2. Github-Account und Userpage
