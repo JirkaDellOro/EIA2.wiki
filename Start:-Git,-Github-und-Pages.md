@@ -1,3 +1,16 @@
+## Checkliste
+Wenn Sie diese Aufgabe vollständig und korrekt erledigt haben, verfügen Sie über
+- eine lauffähige Installation von Eclipse mit arbeitendem TypeScript- und Linter-Plugin
+- einen Workspace an einem Ort Ihrer Wahl, darin zwei Projekte, eines für Ihre Userpage mit Portrait und Steckbrief und eines für die EIA2-Aufgaben
+- zwei lokale Git-Repositories an einem Ort Ihrer Wahl, für jedes Projekt eines
+- zwei damit verbundene Remote-Repositories auf GitHub. Die Repositories heißen "[username].github.io" für die Userpage und (so wird hier angenommen) "EIA2" für die Aufgaben
+- zwei mit diesen Repositories verbundene Github-Pages. Diese sind erreichbar unter "https://[username].github.io" (Userpage) und "https://[username].github.io/EIA2" (Projectpage)
+- die Registrierung des Steckbriefes auf der Kursseite, wo er angezeigt wird
+- eine Datei README.MD und tslint.json in Ihrem EIA2-Projekt und dessen Repositories, parallel dazu einen Ordner für Aufgabe 0 und darin Ihre Lösung für die kleine interaktive Website.
+- je einen Link zu Ihrem EIA2-Repository, zur Userpage und zu Ihrer Lösung in der Projectpage im Steckbrief, sowie einen Link zur Lösung auf der Userpage  
+Alle Repositories, Pages und der Workspace sind synchronisiert
+
+
 ### 1. Installation
 - Installieren Sie die vorgegebene Version von Eclipse, sowie Node, TypeScript und den Linter auf ihrem Arbeitssystem, einem Stick oder einem anderen Medium
 ### 2. Github-Account und Userpage
@@ -27,7 +40,3 @@
 - erstellen Sie klickbare Links zu der Miniseite
   - im Steckbrief und
   - in Ihrer Userpage
-## Checkliste
-Sie haben nun eine lauffähige Installation von Eclipse mit arbeitendem TypeScript- und Linter-Plugin. Sie haben einen Workspace an einem Ort Ihrer Wahl angelegt, darin zwei Projekte, eines für Ihre Userpage und eines für die EIA2-Aufgaben. Die Projekte sind verknüpft mit lokalen Git-Repositories an einem Ort Ihrer Wahl. Zudem haben Sie Verbindungen zu entsprechenden Remote-Repositories auf GitHub. Die Repositories heißen "[username].github.io" für die Userpage und (so wird hier angenommen) "EIA2" für die Aufgaben. Zu beiden Repositories existieren Github-Pages, sie sind erreichbar unter "https://[username].github.io" (Userpage) und "https://[username].github.io/EIA2" (Projectpage)
-
-In einem der beiden Repositories haben Sie Ihren Steckbrief hinterlegt und diesen auf der Kursseite registriert, wo er angezeigt wird. Im EIA2-Projekt haben Sie neben den Dateien README.MD und tslint.json einen Ordner für Aufgabe 0 und darin Ihre Lösung. Workspace, lokale und remote Repositories sowie die Pages sind synchronisiert. Der Steckbrief enthält je einen Link zu Ihrem EIA2-Repository, zur Userpage und zu Ihrer Lösung in der Projectpage. Ein Link zur Lösung ist zudem auf der Userpage zu finden.
