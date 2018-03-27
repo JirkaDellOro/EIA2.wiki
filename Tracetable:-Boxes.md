@@ -52,3 +52,16 @@ function placeDiv(_color: string, _x: number, _y: number, _width: number, _heigh
     s.top = _y + "px";
 }
 ```
+
+Das einzubindende Stylesheet enthält folgende Information:
+```
+div {
+	border: thin solid black;
+	display: "inline-block";
+	background-color: lightgray;
+	width: "100px";
+	height: "100px";
+	left: "0px";
+	top: "0px";
+}
+```
