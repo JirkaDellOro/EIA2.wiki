@@ -40,6 +40,7 @@ namespace Boxes {
         document.body.appendChild(div);
         
         let s: CSSStyleDeclaration = div.style;
+        s.border = "thin solid black";
         s.position = "absolute";
         s.backgroundColor = _color;
         s.width = _width + "px";
@@ -47,18 +48,5 @@ namespace Boxes {
         s.left = _x + "px";
         s.top = _y + "px";
     }
-}
-```
-
-Das einzubindende Stylesheet enthält folgende Information:
-```
-div {
-	border: thin solid black;
-	display: "inline-block";
-	background-color: lightgray;
-	width: "100px";
-	height: "100px";
-	left: "0px";
-	top: "0px";
 }
 ```
