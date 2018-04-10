@@ -9,6 +9,8 @@ Die Inhalte der Karten können einfach Zahlen, Buchstaben oder Begriffe sein, di
 
 Die aufzurufende HTML-Datei enthält nur einen Header mit dem Verweis auf ihr Skript, sowie die beiden Bereiche für die Karten und die Spielerinformation. Die Stil-Informationen zur Anzeige des aufgebauten DOM sind vollständig in der CSS-Datei hinterlegt, also auch für die Erscheinungen der Karten in den Zuständen verdeckt, offen und genommen (hidden, open, taken). Zur entsprechenden Anzeige muss also nur ein Attribut des Kartenelements geändert werden.
 
+Die aufgebaute Seite soll sowohl auf Smartphones, wie auf Tablets und Desktop-Geräten vernünftig dargestellt werden.  
+
 ### Konzeption
 Entwerfen Sie zunächst eine Skizze, welche die Darstellung der Seite im vollständig aufgebauten Zustand darstellt. Weisen Sie dort bereits auf die zu verwendenden HTML-Elemente hin. Stellen Sie dann für die Elemente Stilvorgaben zusammen. Erstellen Sie schließlich ein oder mehrer Aktivitätsdiagramm für das TypeScript-Programm.
 
