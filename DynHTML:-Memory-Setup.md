@@ -19,6 +19,7 @@ Setzen Sie Ihr Konzept syntaktisch korrekt und mit Hilfe des vorgegebenen Coding
 
 ### Recherche
 Es könnte sehr hilfreich sein, wenn Sie folgende Methoden und Attribute einiger Javascript-Objekte bzw. Klassen näher untersuchen:
+- Math.random()
 - Array.splice(...)
 - Document.querySelector(...)
 - Element.setAttribute(...)
