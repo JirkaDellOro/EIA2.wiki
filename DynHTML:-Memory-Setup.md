@@ -16,8 +16,9 @@ Entwerfen Sie zunächst eine Skizze, welche die Darstellung der Seite im vollst�
 Setzen Sie Ihr Konzept syntaktisch korrekt und mit Hilfe des vorgegebenen Coding-Styleguides um.  
 
 ### Recherche
-Es könnte sehr hilfreich sein, wenn Sie folgende Möglichkeiten einiger Javascript-Objekte bzw. Klassen näher untersuchen:
+Es könnte sehr hilfreich sein, wenn Sie folgende Methoden und Attribute einiger Javascript-Objekte bzw. Klassen näher untersuchen:
 - Array.splice(...)
 - Document.querySelector(...)
 - Element.setAttribute(...)
+- Element.className
 
