@@ -1,5 +1,6 @@
 ### Vorbereitung
 Setzen Sie sich zunächst intensiv mit dem Code aus der Vorlesung auseinander. Er wurde ein wenig ergänzt und aufgehübscht. Stellen Sie sicher, dass Sie sämtliche dort behandelte Ereignisse ausgelöst und die Ausgaben in der Konsole erklären können. Widmen Sie sich erst dann den untenstehenden Aufgabenteilen.  
+_PS: dass in Chrome beim aufgeklappten Event unter currentTarget immer null erscheint, ist wohl ein aktueller Browser-Bug_
 
 ### Aufgabe
 Bei Klick auf einen verdeckten Kartenrücken wird der Inhalt angezeigt. Dasselbe geschieht bei Klick auf einen zweiten Kartenrücken. Dann werden die Inhalte verglichen und bei Gleichheit verschwinden die Karten. Bei Ungleichheit werden wieder die Rücken angezeigt. Während beide Karten aufgedeckt sind, ist keine Interaktion möglich. Dieser Zustand soll etwa zwei Sekunden dauern. Sind alle Karten verschwunden, erscheint eine Gratulation!
