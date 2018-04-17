@@ -2,9 +2,9 @@
 
 [[Aufgabe 0: Arbeitsfähigkeit | Start: Git, Github und Pages]]  
 
-[[Aufgabe 1.1.: Cows| Tracetable: Cows]]  
-[[Aufgabe 1.2.: Boxes| Tracetable: Boxes]]  
+[[Aufgabe 1.1: Cows| Tracetable: Cows]]  
+[[Aufgabe 1.2: Boxes| Tracetable: Boxes]]  
 
-[[Aufgabe 2.: DynHTML - Memory| DynHTML: Memory Setup]]  
+[[Aufgabe 2: DynHTML - Memory| DynHTML: Memory Setup]]  
 
-[[Aufgabe 3.: Events - Memory| Events: Memory interaktiv]]  
+[[Aufgabe 3: Events - Memory| Events: Memory interaktiv]]  
