@@ -2,7 +2,7 @@
 Studieren Sie intensiv den Code aus der Vorlesung und experimentieren Sie damit. Stellen Sie sicher, dass sie die Funktionsweise der Formularelemente und des zugeordneten Codes, der assoziativen Arrays und den Bezug zu den Interface-Anweisungen verstehen.  
 
 ### Konzeption
-Dem Memory-Spiel soll ein Userinterface voran gestellt werden, in dem der Nutzer zwischen unterschiedlichen Kartensätzen mit verschiedener Maximalzahl an Karten wählen kann. Zusätzlich kann der die Zahl der tatsächlich zu nutzenden Kartenpaare zwischen 1 und der entsprechenden Maximalzahl wählen. Weiterhin kann die Anzahl und die Namen der teilnehmenden Spieler eingegeben werden. Durch Klick auf einen "Start"-Button beginnt das derart parametrierte Memory-Spiel.  
+Dem Memory-Spiel soll ein Userinterface voran gestellt werden, in dem der Nutzer zwischen unterschiedlichen Kartensätzen mit verschiedener Maximalzahl an Karten wählen kann. Zusätzlich kann er die Zahl der tatsächlich zu nutzenden Kartenpaare zwischen 1 (oder 5 oder so) und der entsprechenden Maximalzahl wählen. Weiterhin kann die Anzahl und die Namen der teilnehmenden Spieler eingegeben werden. Durch Klick auf einen "Start"-Button beginnt das derart parametrierte Memory-Spiel.  
 
 Zeichnen Sie ein Layout für dieses Menü und geben Sie dabei detailliert an, welche Form-Elemente sie einsetzen möchten. Erstellen Sie die erforderlichen Aktivitätsdiagramme, welche die Algorithmen skizzieren, die für die Verarbeitung der Informationen zur Laufzeit sorgen.  
 
