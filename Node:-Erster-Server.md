@@ -5,10 +5,10 @@ Der Code aus der Vorlesung wurde wie angekündigt vervollständigt und noch etwa
 1. Was geschieht in Zeile 9 und was ist das Ergebnis?
 1. Was geschieht in Zeile 25von ServerTest.ts?  
 `let query: AssocStringString = Url.parse(_request.url, true).query;`
-1. Wie arbeitet die for-in-Schleife in Zeile ?
+1. Wie arbeitet die `for-in`-Schleife in Zeile 29?
 1. Was bewirkt die Header-Information "Access-Control-Allow-Origin"?  
 ## 2. Lokale Implementation
-1. Erstellen Sie ein eigenes Projekt mit zugehörigem Github-Repository und kopieren Sie den Code dort hinein. Bringen Sie ihn lokal auf Ihrem Rechner zum laufen. Experimentieren Sie mit der Datenübertragung zum `localhost` und beobachten Sie die Terminalausgaben.
+1. Erstellen Sie ein eigenes Projekt mit zugehörigem Github-Repository und kopieren Sie den Code dort hinein. Bringen Sie ihn lokal auf Ihrem Rechner zum Laufen. Experimentieren Sie mit der Datenübertragung zum `localhost` und beobachten Sie die Terminalausgaben.
 1. Passen Sie den Request-Handler so an, dass alle Query-Daten nicht nur im Terminal, sondern auch in der Response erscheinen. Prüfen Sie das Ergebnis.  
 ## 3. Externe Implementation
 1. Implementieren Sie den Code auf Heroku. Prüfen Sie die Lauffähigkeit auf diesem Remotesystem.
