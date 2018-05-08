@@ -1,7 +1,7 @@
 Der Code aus der Vorlesung wurde wie angekündigt vervollständigt und noch etwas erweitert, die Datei wurde zudem umbenannt in `Server.ts`. Studieren Sie ihn sorgfältig. Clonen Sie hierzu das Github-Repository EIA2-S18_Node und beantworten sie dabei die unten gestellten Fragen. Nutzen Sie hierzu ausgiebig die in der Mindmap referenzierten Dokumentationen. Kern dieser Aufgabe ist die eigene Recherche mit Hilfe der Quellen, der Nachweis ist ein Dokument mit den Antworten und Beschreibungen, welches statt des Konzeptes bis Sonntag zu erstellen und über den Steckbrief zu verlinken ist.  
 
 ## 1. Vorbereitung
-1. Was beschreibt das Interface `AssocStringString`i und wozu kann es verwendet werden?
+1. Was beschreibt das Interface `AssocStringString` und wozu kann es verwendet werden?
 1. Was geschieht in Zeile 9 und was ist das Ergebnis?
 1. Was geschieht in Zeile 25von ServerTest.ts?  
 `let query: AssocStringString = Url.parse(_request.url, true).query;`
