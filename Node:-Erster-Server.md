@@ -3,7 +3,7 @@ Der Code aus der Vorlesung wurde wie angekündigt vervollständigt und noch etwa
 ## 1. Vorbereitung
 1. Was beschreibt das Interface `AssocStringString` und wozu kann es verwendet werden?
 1. Was geschieht in Zeile 9 und was ist das Ergebnis?
-1. Was geschieht in Zeile 25von ServerTest.ts?  
+1. Was geschieht in Zeile 25von Server.ts?  
 `let query: AssocStringString = Url.parse(_request.url, true).query;`
 1. Wie arbeitet die `for-in`-Schleife in Zeile 29?
 1. Was bewirkt die Header-Information `Access-Control-Allow-Origin`?  
