@@ -2,7 +2,7 @@ Entwickeln Sie den Code aus der Übung 4 bzw Lektion L04 zur Studentendatenbank 
 ### Konzeption
 Halten Sie zunächst fest, welche Daten zwischen und Server und Client ausgetauscht werden sollen, und in welche Struktur diese für den Austausch gebracht werden müssen. Beachten Sie dabei, dass der Server unterschiedliche Antworten geben muss für die Aktivitäten "Insert" (neuen Datensatz einfügen), "Refresh" (alle anzeigen) und "Search" (einzelnen Datensatz suchen). Setzen Sie sich dazu im Vorfeld mit dem JSON-Objekt und dessen Methoden `parse` und `stringify` auseinander.
 
-Erstellen Sie dann Aktivitätsdiagramme für die Algorithmen auf dem Client und Server. Beachten Sie dabei, dass die Systeme nahezu vollständig ereignisgetrieben sind.
+Erstellen Sie dann Aktivitätsdiagramme für die Algorithmen auf dem Client und dem Server. Beachten Sie dabei, dass die Systeme nahezu vollständig ereignisgetrieben sind.
 ### Aufräumen & Experimentieren
 Bereinigen Sie den bestehenden Code um überflüssige Datenstrukturen und Anweisungen. Versuchen Sie dann zunächst mit Hilfe eines Formulartags Daten an den Server zu senden. Dieser ist für die finale Implementation wieder zu entfernen.
 ### Produktion
