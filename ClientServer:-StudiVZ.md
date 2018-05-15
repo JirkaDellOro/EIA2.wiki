@@ -4,6 +4,6 @@ Halten Sie zunächst fest, welche Daten zwischen und Server und Client ausgetaus
 
 Erstellen Sie dann Aktivitätsdiagramme für die Algorithmen auf dem Client und Server. Beachten Sie dabei, dass die Systeme nahezu vollständig ereignisgetrieben sind.
 ### Aufräumen
-
-
-Bereinigen Sie um überflüssige Datenstrukturen
+Bereinigen Sie den bestehenden Code um überflüssige Datenstrukturen und Anweisungen.
+### Produktion
+Setzen Sie die Algorithmen entsprechend unserer Coding-Styleguides syntaktisch korrekt um. Testen Sie Ihre Ergebnisse lokal und nach der Implementation auf Github-Pages und Heroku mit mehreren parallel agierenden Clients. Beachten Sie, dass der Server nach dem "Einschlafen" auf Heroku die Daten wieder verliert. Um schneller testen zu können, implementieren Sie einen weiteren Button auf der Client-Seite. Ein Click darauf schickt gleich drei Datensätze zum Einfügen an den Server.
