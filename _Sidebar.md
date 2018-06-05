@@ -17,4 +17,4 @@
 
 [[Aufgabe 7: Datenbank | Database: Installation und Experimente]]  
 
-[[Aufgabe 8: Datenbank: StudiVZ-Suche| Database: Suche in StudiVZ]]  
+[[Aufgabe 8: Datenbank: StudiVZ| Database: Suche in StudiVZ]]  
