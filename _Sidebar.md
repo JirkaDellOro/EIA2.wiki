@@ -16,3 +16,5 @@
 [[Aufgabe 6: ClientServer: StudiVZ| ClientServer: StudiVZ]]  
 
 [[Aufgabe 7: Datenbank | Database: Installation und Experimente]]  
+
+[[Aufgabe 8: Datenbank: Suche in StudiVZ| Database: Suche in StudiVZ]]  
