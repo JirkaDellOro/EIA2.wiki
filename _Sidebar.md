@@ -11,10 +11,12 @@
 
 [[Aufgabe 4: Forms & Interface - Memory| FormElements and Interfaces: Memory]]  
 
-[[Aufgabe 5: Node: Erster Server| Node: Erster Server]]  
+[[Aufgabe 5: Node-Erster Server| Node: Erster Server]]  
 
-[[Aufgabe 6: ClientServer: StudiVZ| ClientServer: StudiVZ]]  
+[[Aufgabe 6: ClientServer-StudiVZ| ClientServer: StudiVZ]]  
 
 [[Aufgabe 7: Datenbank | Database: Installation und Experimente]]  
 
-[[Aufgabe 8: Datenbank: StudiVZ| Database: Suche in StudiVZ]]  
+[[Aufgabe 8: Datenbank-StudiVZ| Database: Suche in StudiVZ]]  
+
+[[Aufgabe 9: Canvas-Seaworld| Canvas: Seaworld]]  
