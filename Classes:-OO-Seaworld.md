@@ -1,4 +1,4 @@
-###Aufgabe
+### Aufgabe
 Beleben Sie Ihre Seaworld durch Animation und refaktorieren Sie sie zu einem objektorientierten Programm!  
 
 Entwickeln Sie Klassen für die Fische, die Luftblasen und alle anderen bewegten Objekte. Achten Sie darauf, dass eine Instanz (also ein Objekt) der Klasse auch wirklich nur ein Objekt auf dem Bildschirm beschreibt, und nicht ganze Gruppen.
@@ -6,8 +6,8 @@ Implementieren Sie die Methoden zum Zeichnen und Bewegen als Objektmethoden in d
 
 Stillstehende Objekte im Hintergrund sollen nur gezeichnet und deren Abbild mit der Hintergrundgrafik gespeichert werden. Studieren Sie hierzu die Befehle `getImageData`und `putImageData`. Hiermit können Sie bei jedem Animationsframe den Hintergrund restaurieren ohne das jedesmal aufwendige Zeichenbefehle abgearbeitet werden müssen.  
 
-###Konzeption
+### Konzeption
 Erstellen Sie für jede Klasse ein kleines Blockdiagramm, in dem Sie den Namen der Klasse, alle erforderlichen Attribute mit Datentypen und die Methoden mit Typ des Rückgabewertes und ggf. der Parameterliste eintragen (siehe Tafelbild aus der Vorlesung auf GitHub https://github.com/JirkaDellOro/EIA2/blob/master/TafelS18/L10_Animation.jpg)
 
-###Produktion
+### Produktion
 Implementieren Sie die Klassen in eigenen Dateien und entfernen Sie den nun überflüssigen Code aus dem Hauptprogramm. Hauptprogramm und Klassen sollen zum gleichen Namespace gehören. 
