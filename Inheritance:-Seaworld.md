@@ -4,11 +4,11 @@
 
 ### Aufgabe
 Entwerfen Sie eine Superklasse, von der alle bewegten Objekte ihrer Unterwasserwelt abgeleitet werden können. Refaktorieren Sie die Klassen dieser Objekte derart, dass sie nun sinnvoll Subklassen dieser Superklasse darstellen. Refaktorieren Sie schließlich das Hauptprogramm entsprechend und nutzen Sie dabei die Polymorphie. Alle Objekte sollten nun nur noch in einem Array vom Typ der Superklasse verwaltet werden.  
+Bei Klick oder Touch in die Unterwasserwelt sollen an der betreffenden Stelle einige Futterflocken entstehen, die langsam zu Boden sinken und dort liegen bleiben.
 
+### Konzeption
+Zeichnen Sie ein vollständiges Klassendiagramm aller ihrer Klassen inklusive Vererbungsrelationen. Erstellen Sie zudem ein Aktivitätsdiagramm für den Klick/Touch und die Bewegungslogik der Futterflocken. 
 
-**Konzeption**
-Zeichnen Sie ein vollständiges Klassendiagramm aller ihrer Klassen inklusive Vererbungsrelationen. Erstellen Sie zudem ein Aktivitätsdiagramm für die Bewegungsmethode der Honigbienen. Studieren Sie zunächst den Code aus der Vorlesung, der nachträglich erweitert wurde.
-
-**Bonusaufgabe**
-Erweitern Sie die Honigbienenklasse um eine Information zu ihrem Nektarfüllstand und um eine Job-Information, die angibt, was die Biene gerade tut. Sie soll zu einer zufällig gewählten Blume fliegen, dort Nektar tanken, zum Bienenkorb zurückfliegen und sich dort übergeben. Implementieren Sie ein entsprechend komplexes Verhalten, so dass die Instanzen der Klasse dieses Honigsammeln darstellen und an den Blüten sowie am Bienenkorb verharren um den Füllstand langsam zu ändern.
+### Produktion
+Refaktorieren und erweitern Sie Ihren Code syntaktisch korrekt und unter strenger Berücksichtigung der Stilregeln.
 
