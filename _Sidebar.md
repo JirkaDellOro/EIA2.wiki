@@ -20,3 +20,5 @@
 [[Aufgabe 9: Canvas-Seaworld| Canvas: Seaworld]]  
 
 [[Aufgabe 10: OO-Seaworld| Classes: OO Seaworld]]  
+
+[[Aufgabe 11: Inheritance-Seaworld| Inheritance: Seaworld]]  
