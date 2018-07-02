@@ -11,4 +11,6 @@ erzielen kann
 
 Beachten Sie die [[Hinweise zur Abschlussarbeit | Hinweise: Abschlussarbeit]]
 
-## Abgabetermin: 23.2.2018
+## Abgabetermin: 29.7.2018
+
+* Zum Praktikum am 4.7.2018 bringen Sie ein kurzes Grobkonzept samt Skizze, damit Sie Ihre Idee knapp darstellen und von den Betreuern prüfen lassen können
