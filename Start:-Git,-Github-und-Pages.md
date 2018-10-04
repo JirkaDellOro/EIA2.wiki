@@ -13,7 +13,7 @@ Alle Repositories, Pages und der Workspace sind synchronisiert
 ### 1. Installation
 - Installieren Sie die vorgegebene Version von Eclipse, sowie Node, TypeScript und den Linter auf ihrem Arbeitssystem, einem Stick oder einem anderen Medium
 ### 2. Github-Account und Userpage
-- Legen Sie sich einen Github-Account an und erstellen Sie eine Userpage
+- Legen Sie sich einen Github-Account an und erstellen Sie eine Userpage (siehe Ast "create user+page" in Mindmap)
 - Stellen Sie ein, dass Sie automatisch über Aktivitäten auf Ihrem Repository benachrichtigt werden
 - Klonen Sie ihr Userpage-Repository in ein Eclipse-Project
 - Gestalten Sie dort Ihre persönliche Userpage mit HTML und CSS
