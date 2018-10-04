@@ -19,7 +19,7 @@ Alle Repositories, Pages und der Workspace sind synchronisiert
 - Erweitern Sie die Datei index.html und gestalten Sie damit Ihre persönliche Userpage in HTML und CSS
 - Pushen Sie diese wieder zurück auf Github
 ### 3. Steckbrief
-- Legen Sie dort auch Ihren Steckbrief und ihr Portrait ab, ggf. in einem eigenen Ordner
+- Legen Sie dort auch Ihren Steckbrief und ihr Portrait ab, ggf. in einem eigenen Ordner. Vorlagen finden Sie im Startpaket auf der Kursseite.
 - Registrieren Sie Ihren Steckbrief auf der Kursseite. Nutzen sie hierfür den Pfad zu Pages (...github.io/...). Prüfen Sie zuvor, dass ihr Browser über Pages Zugriff auf die beiden Dateien hat und sie korrekt anzeigt.
 ### 4. Github-Project und Projectpage
 - Erstellen Sie ein neues Projekt für EIA2 auf Github und erstellen Sie eine Projectpage
