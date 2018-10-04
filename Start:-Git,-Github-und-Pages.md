@@ -15,7 +15,7 @@ Alle Repositories, Pages und der Workspace sind synchronisiert
 ### 2. Github-Account und Userpage
 - Legen Sie sich einen Github-Account an und erstellen Sie eine Userpage (siehe Ast "create user+page" in Mindmap)
 - Stellen Sie ein, dass Sie automatisch über Aktivitäten auf Ihrem Repository benachrichtigt werden
-- Klonen Sie ihr Userpage-Repository in ein Eclipse-Project
+- Klonen Sie ihr Userpage-Repository in ein Eclipse-Project (siehe Ast "Git in Eclipse" in Mindmap)
 - Gestalten Sie dort Ihre persönliche Userpage mit HTML und CSS
 - Pushen Sie diese wieder zurück auf Github
 ### 3. Steckbrief
