@@ -1,5 +1,5 @@
-1. Erstellen Sie eine TraceTable zu untenstehendem TypeScript-Code.
-1. Stellen Sie das Ergebnis grafisch auf Papier dar.
+1. Erstellen Sie eine TraceTable zu untenstehendem TypeScript-Code und parallel dazu Aktivitätsdiagramme, die den Algorithmus beschreiben.
+1. Stellen Sie die zu erwartende Ausgabe grafisch auf Papier dar.
 1. Bringen Sie schließlich den Code zum Laufen und überprüfen Sie das Ergebnis.
 <!--- 1. Verfolgen Sie den Verlauf im Debugger. Bestimmen Sie Abweichungen zu Ihrer Erwartung und erklären Sie diese. -->
 Hinweis: Ein Konzept ist für diese Aufgabe nicht erforderlich.
