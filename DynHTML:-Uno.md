@@ -8,6 +8,6 @@ Bezüglich der Umsetzung ist zu beachten, dass der HTML-Code im Wesentlichen nur
 1. Konzipieren Sie das Programm mit Hilfe vollständiger und aussagekräftiger Aktivitätsdiagramme.  
    - Überlegen Sie dabei, in welcher Form Sie die Information zu den existierenden Karten bereit stellen können, wie daraus zufällig Karten gezogen werden können und dabei keine Karte mehrfach gezogen wird. 
    - Beginnen Sie zunächst mit einem groben Ablauf der wenige, übergeordnete Aktivitäten enthält. Schlüsseln Sie dann die Aktivitäten in eigenen Diagrammen auf.
-   - Beachten Sie, dass ein Konzept sicher nicht im ersten Wurf gelingt, sondern es einige Iterationen brauchen wird, um zu einem tragfähigen Plan zu kommen.
+   - Beachten Sie, dass ein Konzept sicher nicht im ersten Wurf gelingt, sondern es einige Iterationen brauchen wird, um zu einem tragfähigen Plan zu kommen. Jede Version kann dabei die Grundlage für die nächste, verbesserte Version darstellen.
    - Konzept inklusive Skizze müssen zum Praktikum vorliegen. Lassen Sie ihr Konzept von den Betreuern prüfen und stellen Sie qualifizierte Fragen dazu.  
-1. Beginnen Sie dann mit der Implementation. Halten Sie HTML, JS und CSS weitestgehend getrennt in eigenen Dateien. 
+1. Beginnen Sie dann mit der Implementation. Halten Sie HTML, JS und CSS weitestgehend getrennt in eigenen Dateien. Beachten Sie den Ast "Coding Style" der EIA2-Mindmap. Eine strikte Einhaltung der dort angeführten Regeln ist erforderlich.
