@@ -1,5 +1,5 @@
 # Aufgabenstellung
-Bereiten Sie ein browserbasiertes Online-Unospiel vor. In dieser ersten Aufgabe soll nur der Spieltisch mit Ablage- und Nachziehstapel, sowie die Handkarten eines Spielers dynamisch generiert und dargestellt werden.
+Bereiten Sie ein browserbasiertes Online-Unospiel vor. In dieser ersten Aufgabe sollen die Spielfläche mit Ablage- und Nachziehstapel, sowie die Handkarten eines Spielers dynamisch generiert und dargestellt werden.
 
 Nach Aufruf der Webseite gibt der Spieler die Anzahl der Handkarten ein, die ein Spieler zu Spielbeginn erhalten soll. Nach Bestätigung wird das Bild aufgebaut und der Nachziehstapel so wie die Handkarten dargestellt. Die Handkarten werden dabei zufällig aus der Gesamtmenge der Unokarten (nach den offiziellen Spielregeln) ausgewählt. Die visuelle Gestaltung der Karten ist äußerst schlicht und besteht nur aus der Kartenfarbe im Hintergrund und einem Text, im einfachsten Fall der Ziffer mit dem Kartenwert.
 
