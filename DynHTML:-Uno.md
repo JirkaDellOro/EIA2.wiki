@@ -12,7 +12,7 @@ Bezüglich der Umsetzung ist zu beachten, dass der HTML-Code im Wesentlichen nur
    - Konzept inklusive Skizze müssen zum Praktikum vorliegen. Lassen Sie ihr Konzept von den Betreuern prüfen und stellen Sie qualifizierte Fragen dazu.  
 1. Beginnen Sie dann mit der Implementation. Halten Sie HTML, JS und CSS weitestgehend getrennt in eigenen Dateien. Beachten Sie den Ast "Coding Style" der EIA2-Mindmap. Eine strikte Einhaltung der dort angeführten Regeln ist erforderlich.  
 
-** Recherchehinweise **
+**Recherchehinweise**
 Setzen Sie sich mit folgenden TS/JS-Anweisungen auseinander:  
 - Math.random
 - Math.floor
