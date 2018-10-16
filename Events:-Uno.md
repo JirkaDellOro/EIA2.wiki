@@ -1,4 +1,4 @@
-Wir spielen Mau-Mau!
+Wir spielen Uno!
 
 Gegeben sei ein Array, welches die 32 Spielkarten eines Skatblattes als Zeichenketten darstellt in der Form
 ```
