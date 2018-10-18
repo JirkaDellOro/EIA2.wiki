@@ -17,3 +17,4 @@ Setzen Sie sich mit folgenden TS/JS-Anweisungen auseinander:
 - Math.random
 - Math.floor
 - Array.splice
+- String.substr
