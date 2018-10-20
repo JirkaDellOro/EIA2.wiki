@@ -28,6 +28,8 @@ Hiermit versichere ich, dass ich diesen Code selbst geschrieben habe. Er wurde n
 */
 ```
 ### §VIII
+**Stellen Sie spätestens zu den Abgabeterminen die geforderten Daten bereit. Während der Programmierung der Lösung werden noch weitere konzeptionelle Iterationen durchlaufen, wodurch verschiedene Versionen des Konzeptes entstehen. Die finale Version ist zusammen mit der fertig programmierten Lösung abzugeben:**  
+
 Auf der Kursseite wird ein Feedbacksystem mit Ampeln gepflegt, welche fünf Stufen anzeigen können (Grün, Grün-Gelb, Gelb, Gelb-Rot, Rot). Ihre Ampel steht zu Beginn auf Grün und wird folgendermaßen geschaltet
 1. Konzept fehlt zum Praktikumstermin	→ 1/2 Stufe
 1. Lösung nicht rechtzeitig online 	→ 1 Stufe
