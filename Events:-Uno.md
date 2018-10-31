@@ -4,6 +4,7 @@
 - target
 - Hand sortieren
 
+Uno wird interaktiv. Die Spielerin kann durch Klick oder Touch auf eine Handkarte diese ausspielen. Die Karte verschwindet dadurch von seiner Hand, die gleiche Karte erscheint auf dem Ablagestapel. Durch Klick oder Touch auf den Nachziehstapel nimmt sie eine zufällige Karte vom Deck auf die Hand. Letzteres geschieht auch, wenn sie auf der Tastatur die Leerzeichentaste drückt.
 
 Wir spielen Uno!
 
