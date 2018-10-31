@@ -10,12 +10,9 @@ Die Spielerin kann durch Klick oder Touch auf eine Handkarte diese ausspielen. D
 1. Diese Konzeption muss am Sonntag vorliegen, so dass die Betreuern sie prüfen können und eine Freigabe für die Implementation geben können. Verfassen Sie die Konzepte also derart, dass ein nicht mit der Aufgabe vertrauter Programmierer die Lösung implementieren könnte. Das wird das Kriterium für die Betreuer für die Freigabe sein.
 # Implementation
 Beginnen Sie dann mit der Implementation. Beachten Sie den Beispielcode aus der Vorlesung und halten Sie sich strikt an den CodingStyle!
-
+- Achten Sie auch darauf, dass übergeordnete Aktivitäten im Code oben stehen, Unteraktivitäten weiter unten. Ebenso sollte die Installation von Listenern möglichst gleich oben sichtbar werden.
+- die Eigenschaft target des Event-Objekts ist immer vom Typ EventTarget, was sehr weit oben in der Klassenhierarchie steht. Um auf die erweiterten Eigenschaften z.B. eines angeklickten HTML-Elementes zugreifen zu können, muss man TypeScript mitteilen, dass man ein spezialisiertes Objekt erwartet. Dies geschieht, indem man den erwarteten Typ in spitzen Klammern davor schreibt. Beispiel: `let domCard: HTMLElement = <HTMLElement>_event.target;`
 # Recherchehinweise
 - References-UML der MindMap (wurde erweitert um Beispiele)
 - Array.sort
 - DOM-Hierarchy
-- Code-Aufbau, Listenerinstallation und Main an den Anfang, Funktionen weiter unten.
-- target
-- Hand sortieren
-
