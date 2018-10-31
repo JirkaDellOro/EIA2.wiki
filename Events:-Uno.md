@@ -1,3 +1,8 @@
+- DOM-Hierarchy
+- setTimeout
+- Code-Aufbau, Listenerinstallation und Main an den Anfang, Funktionen weiter unten.
+
+
 Wir spielen Uno!
 
 Gegeben sei ein Array, welches die 32 Spielkarten eines Skatblattes als Zeichenketten darstellt in der Form
