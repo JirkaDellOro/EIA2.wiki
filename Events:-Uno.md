@@ -15,4 +15,4 @@ Beginnen Sie dann mit der Implementation. Beachten Sie den Beispielcode aus der 
 # Recherchehinweise
 - References-UML der MindMap (wurde erweitert um Beispiele)
 - Array.sort
-- DOM-Hierarchy
+- DOM-Hierarchy (beachte Unterschied Klassen- und Objekthierarchie)
