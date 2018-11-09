@@ -16,7 +16,10 @@ Das Formular wird teilweise dynamisch per TS/JS aufgebaut. Die erforderlichen Da
 Das Konzept soll eine Qualität aufweisen, wie sie für die Produktion des Weihnachtsbaumkonfigurators durch andere Personen (Grafiker, Programmierer) erforderlich ist, ohne dass diese die Aufgabenstellung im Detail kennen müssen.  
 
 # Produktion
-Setzen Sie die Seite syntaktisch korrekt und lauffähig unter strikter Berücksichtigung der EIA2-CodingStyles um.
+Setzen Sie die Seite syntaktisch korrekt und lauffähig unter strikter Berücksichtigung der EIA2-CodingStyles um. Beachten Sie zudem folgende Hinweise:
+- Coden Sie, wie bei der Konzeption, vom Groben ins Feine. Die Hauptfunktion soll oben stehen, darunter Funktionen, die von ihr aufgerufen werden und darunter weitere Funktionen, die von den aufgerufenen Funktionen wiederum aufgerufen werden usw.
+- Funktionen innerhalb von Funktionen sind derzeit nicht erlaubt.
+- EventListener sollen möglichst weit oben im Code installiert werden, so dass man gleich erkennt, bei welcher Interaktion welche Funktionen aufgerufen werden.
 
 # Recherchehinweise
 - JSON
