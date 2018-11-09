@@ -1,5 +1,5 @@
-# Aufgabe :christmas_tree: 
-Weihnachten naht und damit der große Reibach des Jahres. Eine besondere Geschäftsidee: ein individuell geschmückter Weihnachtsbaum, im Web vom Kunden selbst konfiguriert, wird ihm fix und fertig nach Hause geliefert!
+# Aufgabe
+Weihnachten naht und damit der große Reibach des Jahres. Eine besondere Geschäftsidee: ein individuell geschmückter Weihnachtsbaum, im Web vom Kunden selbst konfiguriert, wird ihm fix und fertig nach Hause geliefert! :christmas_tree: 
 
 Entwickeln Sie den Weihnachtsbaumkonfigurator als Online-Formular. Dabei stehen den Kunden eine große Auswahl an Schmuckartikeln wie Glaskugeln und Lametta, sowie verschiedene Kerzentypen zur Verfügung. All dies kann er in unterschiedlicher Anzahl wählen und kombinieren. Weiterhin gibt es verschiedene Baumarten sowie Halterungen. Zudem kann der Kunde zwischen verschiedenen Lieferoptionen wählen und muss dazu natürlich auch seine Adresse angeben. Alles hat seinen Preis, bei jedem Artikel ist dieser individuell.
 
