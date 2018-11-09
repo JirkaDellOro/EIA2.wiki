@@ -10,9 +10,9 @@ Das Formular wird teilweise dynamisch per TS/JS aufgebaut. Die erforderlichen Da
 # Konzeption
 1. Beginnen Sie wie üblich mit dem Anwendungsfalldiagramm und stellen Sie darin das System, die Anwendungsfälle und deren Verbindung zu den Akteuren dar.
 2. Skizzieren Sie dann das Screenlayout und und markieren Sie wieder die zu verwendenden Auszeichnungen und Attribute. Halten Sie zudem fest, welche Teile statisch in der HTML-Datei definiert, und welche dynamisch erzeugt werden sollen.
-3. Erstellen Sie Ablaufdiagramme für die dynamische Generierung des Formulars sowie für die Interaktion des Kunden und die Anzeige der Zusammenfassung.  
+3. Erstellen Sie Ablaufdiagramme für die dynamische Generierung des Formulars sowie für die Interaktion des Kunden und die Anzeige der Zusammenfassung.  **Tipp:** Lassen Sie bei jeder Interaktion mit dem Formular die Berechnung und Darstellung der Bestellungsübersicht komplett neu durchführen!  
+
 Das Konzept soll eine Qualität aufweisen, wie sie für die Produktion des Weihnachtsbaumkonfigurators durch andere Personen (Grafiker, Programmierer) erforderlich ist, ohne dass diese die Aufgabenstellung im Detail kennen müssen.  
-*Tipp:* Lassen Sie bei jeder Interaktion mit dem Formular die Berechnung und Darstellung der Bestellungsübersicht komplett neu durchführen!
 
 # Produktion
 Setzen Sie die Seite syntaktisch korrekt und lauffähig unter strikter Berücksichtigung der EIA2-CodingStyles um.
