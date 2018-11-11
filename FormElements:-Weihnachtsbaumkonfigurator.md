@@ -23,4 +23,5 @@ Setzen Sie die Seite syntaktisch korrekt und lauffähig unter strikter Berücksi
 
 # Recherchehinweise
 - JSON
+- Number.toFixed()
 - Formularelemente
