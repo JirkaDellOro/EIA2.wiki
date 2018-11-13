@@ -8,3 +8,5 @@
 [[Aufgabe 2: DynHTML-Uno| DynHTML: Uno]]  
 
 [[Aufgabe 3: Events-Uno| Events: Uno]]  
+
+[[Aufgabe 3: Weihnachtsbaumkonfigurator| FormElements: Weihnachtsbaumkonfigurator]]  
