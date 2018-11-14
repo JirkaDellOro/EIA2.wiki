@@ -20,9 +20,10 @@ Setzen Sie die Seite syntaktisch korrekt und lauffähig unter strikter Berücksi
 - Coden Sie, wie bei der Konzeption, vom Groben ins Feine. Die Hauptfunktion soll oben stehen, darunter Funktionen, die von ihr aufgerufen werden und darunter weitere Funktionen, die von den aufgerufenen Funktionen wiederum aufgerufen werden usw.
 - Funktionen innerhalb von Funktionen sind derzeit nicht erlaubt.
 - EventListener sollen möglichst weit oben im Code installiert werden, so dass man gleich erkennt, bei welcher Interaktion welche Funktionen aufgerufen werden.
-- Bringen Sie die Daten, welche die Händlerin bearbeiten soll, in einer eigenen TS-Datei unter, so dass sie nichts mit den anderen Dateien zu tun haben muss. Um diese Datei mit einzubinden ist es lediglich erforderlich, darin den gleichen Namespace anzugeben und sie in der HTML-Datei ebenso zu referenzieren.
+- Bringen Sie die Daten, welche die Händlerin bearbeiten soll, in einer eigenen TS-Datei unter, so dass sie nichts mit den anderen Dateien zu tun haben muss. Um diese Datei mit einzubinden ist es lediglich erforderlich, darin den gleichen Namespace anzugeben und sie in der HTML-Datei ebenso zu referenzieren. Damit ein Programmteil, der in einer anderen Datei definiert ist, auf die Daten zugreifen kann, muss diesen in der Deklaration das Schlüsselwort `export` vorangestellt werden.
 
 # Recherchehinweise
 - JSON
 - Number.toFixed()
 - Type Assertion (in TypeScript)
+- export (in TypeScript)
