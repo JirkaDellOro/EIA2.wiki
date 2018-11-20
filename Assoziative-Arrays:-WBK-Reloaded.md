@@ -9,7 +9,7 @@ Sofern derzeit die Auswahl sehr restriktiv gehandhabt wurde, so dass der Kunde b
 Überarbeiten Sie das Konzept entsprechend der Aufgabenstellung. Achten Sie darauf, dass sie Datenstrukturen und Beispieldaten auf einem Extrablatt notieren. Gehen Sie davon aus, dass die Daten dann im gesamten Programm bekannt sind und daher nicht im Aktivitätsdiagramm erneut angelegt werden müssen.  
 
 # Programmierung
-
+Setzen Sie die Seite syntaktisch korrekt und lauffähig unter strikter Berücksichtigung der EIA2-CodingStyles um.
 
 # Recherche
 Studieren Sie intensiv den Code, der nach der Vorlesung hochgeladen wurde. Untersuchen Sie zunächst die Datenstrukturen. Gehen Sie dann das Hauptprogramm Schritt für Schritt durch um die Zusammenhänge zu verstehen. Üben Sie dabei den Umgang mit dem Debugger.
