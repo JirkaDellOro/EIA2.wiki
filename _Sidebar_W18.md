@@ -10,3 +10,5 @@
 [[Aufgabe 3: Events-Uno| Events: Uno]]  
 
 [[Aufgabe 4: Weihnachtsbaumkonfigurator| FormElements: Weihnachtsbaumkonfigurator]]  
+
+[[Aufgabe 5: WBK-Reloaded| Assoziative Arrays: WBK-Reloaded]]  
