@@ -17,4 +17,5 @@ Der Code aus der Vorlesung wurde wie angekündigt zu einem kleinen Serverprogram
 ## 4. Anbindung des Weihnachtsbaumkonfigurators
 1. Bringen Sie ihrem Weihnachtsbaumkonfigurator bei, zunächst seine Daten bei Klick des Users auf einen Submit-Button an Ihren lokalen Server zu schicken. Überprüfen Sie die Daten in der URL und der Ausgabe des Servers. Sind diese sinnvoll strukturiert, so dass eine Bestellung daraus abgeleitet werden kann?
 1. Schließlich soll der Konfigurator Ihre Heroku-App aufrufen und die Daten dorthin übergeben.
-## 5. Machen Sie den Konfigurator und die Dokumentation ihrer Erfahrungen über den Steckbrief verfügbar.
+## 5. Abgabe
+Machen Sie den Konfigurator und die Dokumentation ihrer Erfahrungen über den Steckbrief verfügbar.
