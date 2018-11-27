@@ -1,4 +1,4 @@
-Der Code aus der Vorlesung wurde wie angekündigt zu einem kleinen Serverprogramm erweitert, die Datei wurde zudem umbenannt in `Server.ts`. Studieren Sie ihn sorgfältig und ziehen sie die in der Mindmap referenzierten Dokumentationen hinzu. Bringen Sie dann diesen Server zunächst bei Ihnen lokal zum Laufen, dann auf Heroku. Leistungsnachweis ist der kommentierte Code zum Praktikumstermin und ein Protokoll zu den Experimenten mit entsprechenden Erklärungen bis zur Abgabe am Sonntag. Gehen Sie also folgendermaßen vor:   
+Der Code aus der Vorlesung wurde wie angekündigt zu einem kleinen Serverprogramm erweitert, die Datei wurde zudem umbenannt in `Server.ts`. Studieren Sie ihn sorgfältig und ziehen sie die in der Mindmap referenzierten Dokumentationen hinzu. Bringen Sie dann diesen Server zunächst bei Ihnen lokal zum Laufen, dann auf Heroku. Leistungsnachweis ist der kommentierte Code zum Praktikumtermin und ein Protokoll zu den Experimenten mit entsprechenden Erklärungen bis zur Abgabe am Sonntag. Gehen Sie also folgendermaßen vor:   
 
 ## 1. Vorbereitung/Recherche
 1. Übernehmen Sie Server.ts in Ihr Repository 
