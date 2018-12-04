@@ -1,0 +1,3 @@
+Die empfangenen Daten des Weihnachtsbaumkonfigurators sollen als entsprechend aufbereitete Zeichenkette zurückgegeben werden, so dass der Client eine formatierte Ausgabe darstellen kann. Konvertieren Sie dazu zunächst den search-String in ein assoziatives Array und erzeugen auf Basis dessen die Antwort des Servers.
+
+Abgabetermin für die fertige Lösung ist diesmal der Beginn des Praktikums am 6.12.2018. Eine Konzeption ist diesmal nicht erforderlich, die Aufgabe ist dafür zu trivial.
