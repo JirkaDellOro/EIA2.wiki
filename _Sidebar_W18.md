@@ -12,3 +12,5 @@
 [[Aufgabe 5: WBK-Reloaded| Assoziative Arrays: WBK-Reloaded]]  
 
 [[Aufgabe 6: Erster Server| Node: Erster Server]]  
+
+[[Aufgabe 7: Formatierte Antwort| Node: HTML Response]]  
