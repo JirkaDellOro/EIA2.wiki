@@ -13,4 +13,4 @@
 
 [[Aufgabe 6: Erster Server| Node: Erster Server]]  
 
-[[Aufgabe 7: Formatierte Antwort| Node: HTML Response]]  
+[[Aufgabe 7.1: Formatierte Antwort| Node: HTML Response]]  
