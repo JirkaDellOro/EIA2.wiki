@@ -1,0 +1,3 @@
+Refaktorieren Sie den Weihnachtsbaumkonfigurator zu einem One-Pager. Die Antwort des Servers bei Bestellung soll wohlformatiert und gestaltet innerhalb des Konfigurators dem Kunden präsentiert werden.
+
+Kopieren Sie hierzu den relevanten Code aus dem Beispiel der aktuellen Lektion. Entwickeln Sie die erforderlichen Algorithmen bzw. Methoden um die zu sendende Information zu strukturieren und die Antwort des Servers darzustellen. 
