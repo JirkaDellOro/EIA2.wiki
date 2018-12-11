@@ -15,3 +15,5 @@
 
 [[Aufgabe 7.1: Formatierte Antwort| Node: HTML Response]]  
 [[Aufgabe 7.2: ClientServer: Ajax| ClientServer: Ajax]]  
+
+[[Aufgabe 8.1: Erste Datenbank| Database: Installation und Experimente]]  
