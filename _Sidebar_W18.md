@@ -17,3 +17,4 @@
 [[Aufgabe 7.2: ClientServer: Ajax| ClientServer: Ajax]]  
 
 [[Aufgabe 8.1: Erste Datenbank| Database: Installation und Experimente]]  
+[[Aufgabe 8.2: ClientServerDatabase| Database: Suche in StudiVZ]]  
