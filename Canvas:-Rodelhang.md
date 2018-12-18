@@ -14,4 +14,4 @@ Setzen Sie schließlich ihr Konzept syntaktisch korrekt und unter strikter Einha
 # Recherche
 Experimentieren Sie mit den grundlegenden Anweisungen des CanvasRenderingContext2D, beachten Sie die MindMap und die Referenzen darin.  
 
-_Viel Spaß mit dem Rodelhang!_
+## Viel Spaß mit dem Rodelhang!
