@@ -21,3 +21,5 @@
 [[Aufgabe 9: Canvas-Rodelhang| Canvas: Rodelhang]]  
 
 [[Aufgabe 10: Classes-Rodelhang| Classes: OO Rodelhang]]  
+
+[[Aufgabe 11: Inheritance-Rodelhang| Inheritance: Rodelhang]]  
