@@ -1,5 +1,5 @@
 # Aufgabe
-Entwickeln Sie eine von drei Applikationen weiter, die wir in diesem Kurs erstellt haben Sie haben die freie Auswahl zwischen
+Entwickeln Sie eine von drei Applikationen weiter, die wir in diesem Kurs erstellt haben. Sie haben die freie Auswahl zwischen
 ## Uno 2.0
 Machen Sie Uno tatsächlich spielbar, sowohl als Einzelspieler-Spiel, als auch als Spiel für wenigstens zwei Spieler über das Netzwerk.
 ### Einzelspieler
@@ -16,9 +16,7 @@ Erweitern Sie den Rodelhang zu einem voll interaktiven Videogame. Durch Klick au
 In einer Cloud-basierten Datenbank wird ein Low-Score gespeichert, in dem Spieler nach Ablauf der Spielzeit unter ihrem Namen die erreichte Punktezahl eintragen lassen können. Die Low-Score-Liste wird bei Spielstart und zwischen den Spielesessions angezeigt.  
 Diese Aufgabe stellt besondere Anforderungen an die Konzeption der Interaktion und Darstellung, das Spiel soll ansprechend sein und Spaß machen.
 
-Beachten Sie die [[Hinweise zur Abschlussarbeit | Hinweise: Abschlussarbeit]]
-
-Plattform?
+Beachten Sie die [[Hinweise zur Abschlussarbeit | Hinweise: Abschlussarbeit]]  
 
 ## Abgabetermin: 17.2.2019
 
