@@ -5,6 +5,7 @@ Gehen Sie bei der Konzeption und Produktion der Abschlussarbeit folgendermaßen 
   * Wenn wir Pull-Requests erstellen, 'mergen' Sie diese nicht gleich in ihr Repository, sondern schauen Sie sich die Änderungen an. Möglicherweise hinterlassen wir nur unformatierte Kommentare, die mit der Codesyntax inkompatibel sind. Sofern das mergen angebracht ist, werden wir das explizit mitteilen.
 * Funktionale Analyse
   * Beschäftigen Sie sich zunächst noch nicht mit der Frage, wie Sie ihr Konzept umsetzen wollen, sondern nur damit, welches Erlebnis der Nutzer haben soll und wie er mit der Anwendung interagiert.
+  * Legen Sie die Plattform (PC, Mobil) entsprechend nachvollziehbarer Kriterien fest und dokumentieren Sie dies.
   * Überlegen Sie auch, wie gegebenenfalls Objekte untereinander interagieren, und unter welchen Bedingungen bestimmte
 Interaktionen nicht möglich sind.
   * Verfassen Sie eine detaillierten Beschreibung von Aufbau und Ablauf aus Sicht des Nutzers, sowie der Interaktionsmöglichkeiten und deren Auswirkungen sowie der Restriktionen. Hier können Sie gerne schon Aktivitätsdiagramme nutzen, welche den Zusammenhang zwischen Nutzeraktivität und Anwendungsreaktion darstellen.
