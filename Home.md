@@ -12,17 +12,17 @@ Beachten Sie die Informationskaskade! Bei technischen Problemen und inhaltlichen
 ### §IV
 Beginnen Sie die Arbeit an jeder Aufgabe (außer Nr. 0) mit einem Konzept. Dieses enthält immer eine oder mehrere Skizzen, eine Beschreibung der Lösung und eine Analyse, bei der bereits die wichtigsten Algorithmen aufgezeigt werden. Nutzen Sie hierzu intensiv Aktivitäts- und Klassendiagramme! Publizieren Sie dieses Konzept spätestens am Abend vor dem Praktikum auf der Kursseite und bringen Sie diese Vorarbeiten stets mit in die Praktikumsveranstaltung. Die Betreuer sind angehalten, die Unterstützung zu verweigern, wenn Sie keine Visualisierung Ihrer Herangehensweise vorlegen. Halten Sie sich immer Papier und Bleistift bereit, um auch während des Praktikums zu planen und zu skizzieren.
 ### §V
-**Beachten Sie bei der Programmierung unbedingt die Stilvorgaben, der Code soll dadurch weitestgehend selbsterklärend sein. Nutzen Sie Kommentare sparsam, da diese bei Änderungen zusätzlich gepflegt werden müssen. Beachten Sie die Fehlermeldungen und Warnungen des Compilers und des Linters. Eliminieren Sie diese vollständig, indem sie ihren Code entsprechend korrigieren. Bevor sie Code in das Repository übernehmen, lassen Sie immer eine automatische Formatierung durchführen!**
+**Beachten Sie bei der Programmierung unbedingt die Stilvorgaben (s. [MindMap](https://jirkadelloro.github.io/FreeMindViewer/?map=EIA2.mm&path=https://jirkadelloro.github.io/EIA2)), der Code soll dadurch weitestgehend selbsterklärend sein. Nutzen Sie Kommentare sparsam, da diese bei Änderungen zusätzlich gepflegt werden müssen. Beachten Sie die Fehlermeldungen und Warnungen des Compilers und des Linters. Eliminieren Sie diese vollständig, indem sie ihren Code entsprechend korrigieren. _Bevor sie Code in das Repository übernehmen, lassen Sie immer eine automatische Formatierung durchführen!_**
 ### §VI
 **Warten Sie bei Unklarheiten und Problemen nicht lange, bevor Sie einen Issue posten. Kommunizieren Sie stattdessen intensiv mit Ihren Betreuern, das wird positiv als Mitarbeit wahrgenommen. Achten Sie dabei aber darauf, dass ihr Remote-Repository auf dem aktuellen Stand ist. Wenn Sie ihr Problem selbst lösen konnten, bevor Hilfe kam, verfassen Sie eine kurze Notiz mit einer Lösungsbeschreibung zum Issue. Schließen Sie bitte die Issues, die Sie eröffnet haben, wenn das Problem gelöst wurde.**
 ### §VII
 Platzieren Sie zu Beginn ihres Programmcodes, außer bei Aufgabe 0, immer folgende Kommentarzeilen, wobei Sie die Texte in Klammern durch ihre persönlichen bzw. aktuellen Daten ersetzen
 ```
 /*
-Aufgabe: (Nummer und Titel der Aufgabe)
-Name: (Ihr Name)
-Matrikel: (Ihre Matrikelnummer)
-Datum: (Datum der letzten Bearbeitung)
+Aufgabe: <Nummer und Titel der Aufgabe>
+Name: <Ihr Name>
+Matrikel: <Ihre Matrikelnummer>
+Datum: <Datum der letzten Bearbeitung>
 	
 Hiermit versichere ich, dass ich diesen Code selbst geschrieben habe. Er wurde nicht kopiert und auch nicht diktiert.
 */
