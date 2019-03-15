@@ -38,4 +38,17 @@ Auf der Kursseite wird ein Feedbacksystem mit Ampeln gepflegt, welche fünf Stuf
 
 Die Fälle 3 und 4 sind implizit mit der Aufforderung verbunden, ihre Arbeit im folgenden Praktikum vor dem Betreuer zu verteidigen. Sofern Sie dabei die erforderliche Kompetenz nachweisen können, wird die Ampel wieder eine halbe Stufe zurück geschaltet. Seien Sie bestrebt, ihre Ampel immer auf grün zu halten! Springt sie auf Rot, ist die Qualifikation für die Abschlussarbeit verloren.
 ### Achtung
-Im Praktikum ist ausschließlich die aktuelle Aufgabe Thema. Sofern Sie die Arbeit des vorangegangenen Praktikums verteidigen müssen, bereiten Sie sich im Vorfeld darauf vor, nicht während der Praktikumszeit! Nutzen Sie die Issues!
+Im Praktikum ist ausschließlich die aktuelle Aufgabe Thema. Sofern Sie die Arbeit des vorangegangenen Praktikums verteidigen müssen, bereiten Sie sich im Vorfeld darauf vor, nicht während der Praktikumszeit! Nutzen Sie die Issues!  
+### Isssues Posten
+Damit wir Ihnen auch richtig gut und schnell helfen können, beachten Sie folgendes
+
+- kopieren Sie ihren Code nicht in den Post (da geht die Formatierung etc. verloren)  
+- sondern laden Sie ihn in ihr Remote-Repo (da haben wir die Farbkennzeichnungen und Zeilennummern)  
+- und kopieren Sie den Link darauf in den Post (dann können wir sofort ins Repo)  
+- sowie einen Link auf die Lösung in Pages (dann können wir uns sofort das Laufzeitverhalten anschauen)  
+- lassen Sie den Code vor dem commit/push unbedingt automatisch formatieren (dann könne wir manche Fehler mit dem ersten Blick erkennen, und Sie selbst vielleicht auch)  
+- kopieren Sie gerne Fehlerbeschreibungen in den Post und geben an, in welchen Zeilen die Fehler auftreten (dann müssen wir nicht darum rätseln)  
+- wenn der Compiler nicht meckert, aber sich das Programm nicht wie erwartet verhält, schauen Sie mal in die Browserkonsole (F12)  
+- falls Ihnen die Fehlermeldung dort nichts sagt, kopieren Sie sie mit in den Post.  
+
+Bitte schließen Sie die Issues, wenn das Problem gelöst ist. Das können nur Sie selbst beurteilen.
