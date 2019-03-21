@@ -22,7 +22,7 @@ Alle Repositories, Pages und der Workspace sind synchronisiert
 - Legen Sie dort auch Ihren Steckbrief und ihr Portrait ab, ggf. in einem eigenen Ordner. Vorlagen finden Sie im Startpaket auf der Kursseite. Achten Sie auf die korrekte Bildgröße beim Portrait
 - Registrieren Sie Ihren Steckbrief auf der Kursseite. Nutzen sie hierfür den Pfad zu Pages (...github.io/...). Prüfen Sie zuvor, dass ihr Browser über Pages Zugriff auf die beiden Dateien hat und sie korrekt anzeigt.
 ### 4. Github-Project und Projectpage
-- Erstellen Sie ein neues Projekt für EIA2 auf Github und erstellen Sie eine Projectpage
+- Erstellen Sie ein neues Repository für EIA2 auf Github und aktivieren Sie Pages
 - Klonen Sie das Projekt in einen eigenen Ordner in VSCode
 - Kopieren Sie die Dateien "tsconfig.json" und "tslint.json" vom EIA2-Repository in dieses Projekt. Diese steuern das Verhalten des Compilers, der den Code übersetzt, sowie des Linters, der Ihnen beim ordentlichen Erstellen des Codes hilft
 ### 5. Eine winzige, interaktive Webseite 
