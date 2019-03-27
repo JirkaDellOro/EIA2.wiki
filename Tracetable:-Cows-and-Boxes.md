@@ -17,6 +17,7 @@ Gewöhnen Sie sich zudem an, auch bei Ihren eigenen Projekten zu Beginn der Arbe
 1. Stellen Sie die zu erwartende Ausgabe grafisch auf Papier dar.
 1. Bringen Sie schließlich den Code zum Laufen und überprüfen Sie das Ergebnis.
 1. Verfolgen Sie den Verlauf im Debugger. Bestimmen Sie Abweichungen zu Ihrer Erwartung und erklären Sie diese.
+1. Versuchen Sie ein Aktivitätsdiagramm für den Programmablauf zu konstruieren. Nutzen Sie dafür das in der Veranstaltung ausgeteilte ([oder auch hier einsehbare](https://github.com/JirkaDellOro/EIA2/blob/master/ActivityDia2Code.pdf)) Merkblatt sowie das Beispiel aus der ersten Aufgabe.
 
 ```typescript
 namespace Boxes {
