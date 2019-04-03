@@ -8,6 +8,9 @@ Bereiten Sie ein Browserbasiertes Mau Mau Spiel vor. In dieser ersten Aufgabe so
 
 Nach Aufruf der Webseite gibt der Spieler die Anzahl der Handkarten ein, die ein Spieler zu Spielbeginn erhalten soll. Nach Bestätigung wird das Bild aufgebaut und der Nachziehstapel so wie die Handkarten dargestellt. Die Handkarten werden dabei zufällig aus der Gesamtmenge der MauMau Karten (Skatdeck) ausgewählt. Die visuelle Gestaltung der Karten kann äußerst schlicht gehalten werden und muss nur aus der Kartenfarbe im Hintergrund und einem Text, im einfachsten Fall der Kartenwert mit dem Symbol (♥♦♣♠) bestehen. Andere Gestaltungen (weißer Hintergrund, dafür farbiger Text) sind auch denkbar.
 
+*Anwendungsfalldiagramm*  
+![](https://i.imgur.com/MeCQcAJ.png)
+
 Bezüglich der Umsetzung ist zu beachten, dass der HTML-Code im Wesentlichen nur einen Aufruf eines Scripts enthalten soll, welches dann die Seite aufbaut. Auch eine grundsätzliche Aufteilung von Spielbereichen für Handkarten, Ablage- und Nachziehstapel können in der HTML-Datei definiert sein.
 
 ### Vorgehensweise
