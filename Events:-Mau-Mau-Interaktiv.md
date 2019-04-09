@@ -19,7 +19,8 @@ Die Spielerin kann durch einen Klick (oder Touch) auf eine Handkarte diese Aussp
 Beginnen Sie dann mit der Implementation. Beachten Sie den Beispielcode aus der Vorlesung und halten Sie sich strikt an den CodingStyle!  
 - Achten Sie auch darauf, dass übergeordnete Aktivitäten im Code oben stehen, Unteraktivitäten weiter unten. Ebenso sollte die Installation von Listenern möglichst gleich ganz oben sichtbar werden.  
 - Die Eigenschaft `target` des Event-Objekts ist immer vom Typ EventTarget, was sehr weit oben in der Klassenhierarchie steht. Um auf die erweiterten Eigenschaften z.B. eines angeklickten HTML-Elementes zugreifen zu können, muss man TypeScript mitteilen, dass man ein spezialisiertes Objekt erwartet. Dies geschieht, indem man den erwarteten Typ in spitzen Klammern davor schreibt. Beispiel: `let domCard: HTMLElement = <HTMLElement>_event.target;`  
-Diesen Vorgang nennt man auch "casten".
+Diesen Vorgang nennt man auch "casten".  
+- Verwenden Sie _nicht_ die HTML Auszeichnung `onclick` sondern ausschließlich `addEventListener` in TS. Warum genau lernen wir in der nächsten Vorlesung.
 
 
 ### Recherchehinweise
