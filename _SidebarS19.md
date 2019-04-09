@@ -5,3 +5,5 @@
 [[Aufgabe 1: Tracetables | Tracetable: Cows and Boxes]]
 
 [[Aufgabe 2: Mau Mau | DynHTML: Mau Mau]]
+
+[[Aufgabe 3: Mau Mau Interaktiv | Events: Mau Mau Interaktiv]]
