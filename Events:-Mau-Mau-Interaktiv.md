@@ -1,6 +1,6 @@
 Stellen Sie zunächst sicher, dass tslint auf ihrem Rechner korrekt installiert und die VSCode Erweiterung aktiviert ist.  
 
-Öffnen Sie am besten einmal den EIA2 Repository Ordner in VSCode. So können immer direkt an ihren Aufgaben weiterarbeiten und müssen nicht immer erste irgendwelche Dateien zusammensuchen.
+Öffnen Sie am besten einmal den EIA2-Repository-Ordner in VSCode. So können immer direkt an ihren Aufgaben weiterarbeiten und müssen nicht immer erste irgendwelche Dateien zusammensuchen.
 
 ## Aufgabenstellung
 **Mau Mau wird interaktiv.**  
@@ -11,7 +11,7 @@ Die Spielerin kann durch einen Klick (oder Touch) auf eine Handkarte diese aussp
 1. Erstellen Sie zunächst ein Anwendungsfalldiagramm. Stellen Sie hierbei vereinfacht die Interaktionsmöglichkeiten der Spielerin mit dem System Mau Mau dar. Beachten Sie die Recherchehinweise sowie das Beispiel aus der letzten Aufgabe.  
 1. Erstellen Sie eine neue Skizze mit sämtlichen relevanten HTML-Auszeichnungen und deren Eigenschaften. Lassen Sie hierbei Ihre Erfahrung aus der vorangegangenen Aufgabe einfließen.  
 1. Erstellen Sie für alle Anwendungsfälle aussagekräftige, vollständige und syntaktisch korrekte Aktivitätsdiagramme. Sie wissen, dass Elemente des DOM Informationen zu Ereignissen im System erhalten können, insbesondere zum Typ des Ereignisses und dessen Ziel. Wenden Sie diese Kenntnis an.  
-1. Erweitern und korrigieren Sie auch das Konzept zum Hauptprogramm und den bereits vorhandenen Funktionen um die Aktivitäten, die erforderlich sind, um das EventSystem zu nutzen und die Interaktion zu ermöglichen. 
+1. Erweitern und korrigieren Sie auch das Konzept zum Hauptprogramm und den bereits vorhandenen Funktionen um die Aktivitäten, die erforderlich sind, um das Eventsystem zu nutzen und die Interaktion zu ermöglichen. 
     - Es ist durchaus möglich, dass Sie während der Recherche feststellen, dass die bislang von Ihnen gewählten Strukturen oder Algorithmen für die Lösung der aktuellen Aufgabe suboptimal sind. Gehen Sie dann ein entsprechendes Redesign an.
 1. Die Konzeption muss zum Praktikumstermin vorliegen. Sprechen Sie dieses mit Ihren Betreuern durch und fangen Sie erst danach an mit der Implementation.
 
