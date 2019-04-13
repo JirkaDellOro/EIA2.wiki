@@ -4,7 +4,7 @@ Stellen Sie zunächst sicher, dass tslint auf ihrem Rechner korrekt installiert 
 
 ## Aufgabenstellung
 **Mau Mau wird interaktiv.**  
-Die Spielerin kann durch einen Klick (oder Touch) auf eine Handkarte diese Ausspielen. Die Karte verschwindet dadurch von ihrer Hand, die gleiche Karte erscheint auf dem Ablagestapel. Durch Klick oder Touch auf den Nachziehstapel nimmt sie eine zufällige Karte vom Deck auf die Hand. Letzteres geschieht auch, wenn sie auf der Tastatur die Leerzeichentaste drückt. Sind keine Karten mehr im Deck, ist diese Interaktion allerdings nicht mehr möglich, sie kann aber noch die restlichen Karten der Hand ausspielen. Bei den Handkarten befindet sich zudem ein Button, dessen Betätigung eine Sortierung der Handkarten nach Symbol (und wenn Sie es hinbekommen, Kartenwert) bewirkt.
+Die Spielerin kann durch einen Klick (oder Touch) auf eine Handkarte diese ausspielen. Die Karte verschwindet dadurch von ihrer Hand, die gleiche Karte erscheint auf dem Ablagestapel. Durch Klick oder Touch auf den Nachziehstapel nimmt sie eine zufällige Karte vom Deck auf die Hand. Letzteres geschieht auch, wenn sie auf der Tastatur die Leerzeichentaste drückt. Sind keine Karten mehr im Deck, ist diese Interaktion allerdings nicht mehr möglich, sie kann aber noch die restlichen Karten der Hand ausspielen. Bei den Handkarten befindet sich zudem ein Button, dessen Betätigung eine Sortierung der Handkarten nach Symbol (und wenn Sie es hinbekommen, Kartenwert) bewirkt.
 
 ## Konzeption
 
@@ -34,6 +34,6 @@ Diesen Vorgang nennt man auch "casten".
 
 - _Achten Sie darauf, dass Sie nur die vorliegende Aufgabe bearbeiten und nicht schon weiter denken._
 
-- Verlinken Sie das das aktuelle Konzept sowie Ihre (ausführbare) html Datei im Steckbrief. Beim Klick auf den Link sollten die Betreuer direkt auf die oben genannten Dateien weitergeleitet werden, und nicht erst in Ihrem Repository nach der richtigen Datei suchen müssen. **Ist dies nicht gewährleistet, gibt es eine Ampel.**
+- Verlinken Sie das aktuelle Konzept sowie Ihre (ausführbare) html-Datei im Steckbrief. Bei Klick auf den Link sollten die Betreuer direkt auf die oben genannten Dateien weitergeleitet werden, und nicht erst in Ihrem Repository nach der richtigen Datei suchen müssen. **Ist dies nicht gewährleistet, schaltet die Ampel eine Stufe weiter.**
 
-- Verwenden Sie keine anonymen Funktionen. Besonders bei der Sortierfunktion sind viele JS Beispiele mit Hilfe von anonymen Funktionen gelöst. Anonyme Funktionen sind in unserem Kurs genauso verboten wie verschachtelte Funktionen und der Datentyp `any`.
+- Verwenden Sie keine anonymen Funktionen. Besonders bei der Sortierfunktion sind viele JS-Beispiele mit Hilfe von anonymen Funktionen gelöst. Anonyme Funktionen sind in unserem Kurs genauso verboten wie verschachtelte Funktionen und der Datentyp `any`.
