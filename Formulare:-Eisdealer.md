@@ -21,3 +21,7 @@ Beginnen Sie dann mit der Implementation. Ziehen Sie den Beispielcode aus der Vo
 ## Recherchehinweise
 
 - [Eisausgabe](https://v.redd.it/y9vdbcdt7ls21)
+
+### Ostergeschenk
+[Geschenk 1](http://imgur.com/gallery/7JLo9Bg)  
+[Geschenk 2](http://imgur.com/gallery/ufEv5Y1
