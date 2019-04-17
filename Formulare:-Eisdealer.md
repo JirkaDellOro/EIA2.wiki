@@ -24,4 +24,4 @@ Beginnen Sie dann mit der Implementation. Ziehen Sie den Beispielcode aus der Vo
 
 ### Ostergeschenk
 [Geschenk 1](http://imgur.com/gallery/7JLo9Bg)  
-[Geschenk 2](http://imgur.com/gallery/ufEv5Y1
+[Geschenk 2](http://imgur.com/gallery/ufEv5Y1)
