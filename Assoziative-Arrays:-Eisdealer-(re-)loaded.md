@@ -16,9 +16,8 @@ Die in der letzten Aufgabe entwickelte Seite ist schön und gut aber leider sehr
 Dazu wird ein Mitarbeiter beim Verkäufer geschult, dass dieser weiß, wie er die Datensätze einzutragen hat - gehen Sie also von einem fähigen Mitarbeiter aus, welcher Ihre Datenstrukturen kennt und weiß, wie er diese Manipulieren muss, um das gewünschte Ergebnis zu erzielen.
 
 Trennen Sie den Code in zwei Dateien:  
-- Die erste Datei soll ausschließlich zum Anlegen der genannten Datenstruktur (in einer Variable) mit dem Sortiment des Eisdealers dienen. 
-- Die zweite Datei kümmert sich darum, die Shop Seite aus der gegebenen Datenstruktur zu generieren und sie auch sonst funktional zu machen.
-
+- Die erforderlichen Daten zu veränderlichen Teilen des Angebots, wie z.B. die Eissorten und Preise, sind in einer eigenen TS/JS-Datei mit Hilfe geeigneter und erweiterbarer Datenstrukturen definiert. Somit genügt es, in dieser Datei die Daten zu verändern oder zu ergänzen, um das Angebot des Eisdealers anzupassen. 
+- Die zweite Datei kümmert sich darum, die Shop Seite aus der gegebenen Datenstruktur dynamisch zu generieren/aufzubauen und sie auch sonst funktional zu machen.
 
 Selbstverständlich sollen die Interaktionsmöglichkeiten aus der letzten Woche weiterhin möglich sein.
 
