@@ -31,12 +31,12 @@ Hiermit versichere ich, dass ich diesen Code selbst geschrieben habe. Er wurde n
 **Stellen Sie spätestens zu den Abgabeterminen die geforderten Daten bereit. Während der Programmierung der Lösung werden noch weitere konzeptionelle Iterationen durchlaufen, wodurch verschiedene Versionen des Konzeptes entstehen. Die finale Version ist zusammen mit der fertig programmierten Lösung abzugeben:**  
 
 Auf der Kursseite wird ein Feedbacksystem mit Ampeln gepflegt, welche fünf Stufen anzeigen können (Grün, Grün-Gelb, Gelb, Gelb-Rot, Rot). Ihre Ampel steht zu Beginn auf Grün und wird folgendermaßen geschaltet
-1. Konzept fehlt zum Praktikumstermin	→ 1/2 Stufe
-1. Lösung nicht rechtzeitig online 	→ 1 Stufe
-1. Lösung ist unzureichend 		→ 1/2 Stufe
-1. Lösung scheint ein Plagiat zu sein 	→ 1/2 Stufe  
+1. Konzept fehlt zum Praktikumstermin	→ 1 Stufe
+1. Lösung nicht rechtzeitig online 	→ 2 Stufen
+1. Lösung ist unzureichend 		→ 1 Stufe
+1. Lösung scheint ein Plagiat zu sein 	→ 1 Stufe  
 
-Die Fälle 3 und 4 sind implizit mit der Aufforderung verbunden, ihre Arbeit im folgenden Praktikum vor dem Betreuer zu verteidigen. Sofern Sie dabei die erforderliche Kompetenz nachweisen können, wird die Ampel wieder eine halbe Stufe zurück geschaltet. Seien Sie bestrebt, ihre Ampel immer auf grün zu halten! Springt sie auf Rot, ist die Qualifikation für die Abschlussarbeit verloren.
+Die Fälle 3 und 4 sind implizit mit der Aufforderung verbunden, ihre Arbeit im folgenden Praktikum vor dem Betreuer zu verteidigen. Sofern Sie dabei die erforderliche Kompetenz nachweisen können, wird die Ampel wieder eine Stufe zurück geschaltet. Seien Sie bestrebt, ihre Ampel immer auf grün zu halten! Springt sie auf Rot, ist die Qualifikation für die Abschlussarbeit verloren.
 ### Achtung
 Im Praktikum ist ausschließlich die aktuelle Aufgabe Thema. Sofern Sie die Arbeit des vorangegangenen Praktikums verteidigen müssen, bereiten Sie sich im Vorfeld darauf vor, nicht während der Praktikumszeit! Nutzen Sie die Issues!  
 ### Isssues Posten
