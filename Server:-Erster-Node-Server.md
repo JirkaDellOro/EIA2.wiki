@@ -17,6 +17,8 @@ Studieren Sie den Code aus der Vorlesung sorgfältig und ziehen sie die in der M
 1. Implementieren Sie den Code auf Heroku. Prüfen Sie die Lauffähigkeit auf diesem Remotesystem.
 1. Erstellen Sie in Ihrem Steckbrief einen Link zu Ihrer Heroku-App samt beispielhafter Query-Daten in der URL. Durch einen Klick darauf soll in einem neuen Browsertab die App gestartet, die mitgegebenen Daten verarbeitet und die Response dargestellt werden.
 
+_Die Hochschule bietet zusammen mit dem Land eine Studierendencloud an, über die man seine eigenen Server starten und verwalten kann (https://studicloud.hs-furtwangen.de/). Wer sich etwas tiefergehend mit der Thematik Server beschäftigen möchte, kann ja versuchen, seinen eigenen Server auf der Studi-Cloud statt auf Heroku aufzusetzen._
+
 ## 4. Anbindung des Eisdealers
 1. Bringen Sie Ihrer Eisdealerseite bei, zunächst ihre Daten bei Klick des Users auf einen Submit-Button an Ihren lokalen Server zu schicken. Überprüfen Sie die Daten in der URL und der Ausgabe des Servers. Sind diese sinnvoll strukturiert, so dass eine Bestellung daraus abgeleitet werden kann? Wenn nicht, passen Sie ihre Seite so an, dass die Daten sinnvoll strukturiert sind.
 1. Schließlich soll die Eisdealer Seite Ihre Heroku-App aufrufen und die Daten dorthin übergeben.
