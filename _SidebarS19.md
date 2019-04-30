@@ -11,3 +11,5 @@
 [[Aufgabe 4: Eisdealer | Formulare: Eisdealer]]
 
 [[Aufgabe 5: Eisdealer re-loaded | Assoziative Arrays: Eisdealer (re )loaded]]
+
+[[Aufgabe 6: Erster Node Server | Server: Erster Node Server]]
