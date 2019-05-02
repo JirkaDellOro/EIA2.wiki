@@ -1,5 +1,7 @@
 Studieren Sie den Code aus der Vorlesung sorgfältig und ziehen sie die in der Mindmap referenzierten Dokumentationen hinzu. 
 
+# http://bit.ly/2GIi90H
+
 ## 1. Vorbereitung/Recherche
 1. Übernehmen Sie die Server.ts in Ihr Repository 
 2. Kommentieren Sie jede Zeile des Codes und erklären Sie, was passiert und wozu. Dieser Aufgabenteil ersetzt die Konzeption und muss bis Donnerstagmorgen zum Praktikum erledigt und über einen Steckbrieflink verfügbar sein.
