@@ -7,7 +7,7 @@ Studieren Sie den Code aus der Vorlesung sorgfältig und ziehen sie die in der M
 ## 2. Lokale Implementation
 1. Installieren Sie über npm `@types/node` in Ihrem Repository Ordner. 
 1. Starten Sie nun den Server lokal auf Ihrem Entwicklungsrechner mit node ....
-1. Rufen sie die im Browser den URL "http://localhost:8100/" auf. Beobachten Sie die Serverausgaben in der Systemkonsole.
+1. Rufen sie im Browser den URL "http://localhost:8100/" auf. Beobachten Sie die Serverausgaben in der Systemkonsole.
 1. Schreiben Sie ein wenig Text hinter den letzten Schrägstrich des URL und schicken Sie den Aufruf erneut ab. Erklären Sie, was passiert.
 1. Passen Sie den Request-Handler so an, dass der eingegebene Text nicht nur auf der Website, sondern auch im Terminal erscheint. Prüfen Sie das Ergebnis.  
 1. Finden Sie heraus, wie Sie den lokalen Server beenden können.
