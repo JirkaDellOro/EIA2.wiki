@@ -13,3 +13,5 @@
 [[Aufgabe 5: Eisdealer re-loaded | Assoziative Arrays: Eisdealer (re )loaded]]
 
 [[Aufgabe 6: Erster Node Server | Server: Erster Node Server]]
+
+[[Aufgabe 7: Serverseitige Verarbeitung | Server: Serverseitige Verarbeitung]]
