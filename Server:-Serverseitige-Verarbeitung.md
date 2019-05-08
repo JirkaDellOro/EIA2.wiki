@@ -28,6 +28,7 @@ Verlinken Sie die neue Eisdealer Seite sowie ihre Server.ts Datei (letztere auf 
 - [Domänenübergreifendes Aktivitätsdiagramm für Serveranfrage](https://github.com/JirkaDellOro/EIA2/blob/master/UML_ServerClient_mit_Node.pdf)
 - Denken Sie an die package.json
 - Denken Sie daran, dass Sie Heroku neu deployen müssen, um Ihre Änderungen wirksam zu machen.
+- Wenn Sie Mal in ihrem Code den Fehler nicht finden, versuchen Sie es doch Mal mit der [Gummi-Enten-Methode](https://rubberduckdebugging.com).
 
 ### Weiteres
 
