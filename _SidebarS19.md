@@ -15,3 +15,5 @@
 [[Aufgabe 6: Erster Node Server | Server: Erster Node Server]]
 
 [[Aufgabe 7: Serverseitige Verarbeitung | Server: Serverseitige Verarbeitung]]
+
+[[Aufgabe 8: Erste Datenbank | Database: Installation und Experimente]]
