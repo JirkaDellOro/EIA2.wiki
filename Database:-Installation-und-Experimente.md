@@ -1,3 +1,5 @@
+Bitte denken Sie daran, die Vorlesung zu evaluieren unter https://feval.hs-furtwangen.de/
+
 ## 0. Konzept
 * Konzipieren Sie ein Domänen-übergreifendes Aktivitätsdiagramm für den hypothetischen Fall, dass eine Bestellung der Eisdealerseite in einer Datenbank abgespeichert werden soll. Dazu muss die Anfrage an einen Server geschickt werden, welcher diese dann verarbeitet und in einer Datenbank einträgt. Wenn dies geklappt hat, soll der Server dem Client eine Erfolgsmeldung ausgeben.
 ## 1. Lokale Installation
