@@ -17,6 +17,7 @@ Bitte denken Sie daran, die Vorlesung zu evaluieren unter https://feval.hs-furtw
 * Experimentieren Sie auch hier mit Collections und Dokumenten, erstellen, manipulieren und löschen Sie mehrere davon
 * Kreieren Sie einen User für diese Datenbank
 ## 4. Zugang
+⚠️ DIESE AUFGABE IST DERZEIT NICHT MÖGLICH, DA DER SERVER NICHT AUF DIE mongodb.com SEITE AUSGELEGT IST! Ich schicke eine Mail wenn es updates dazu gibt! ⚠️ 
 * Platzieren Sie einen Link in Ihrem Steckbrief auf die Web-Anwendung https://mongodbrowser.herokuapp.com/ und ergänzen sie diesen um die richtigen GET-Query-Parameter, so dass der Inhalt einer gut gefüllten Collection Ihrer mLab-Datenbank beim Anklicken des Links angezeigt wird.
 
 ### Hinweise 
