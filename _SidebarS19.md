@@ -17,3 +17,5 @@
 [[Aufgabe 7: Serverseitige Verarbeitung | Server: Serverseitige Verarbeitung]]
 
 [[Aufgabe 8: Erste Datenbank | Database: Installation und Experimente]]
+
+[[Aufgabe 9: Serveranbindung Datenbank | Database: Suche in StudiVZ]]
