@@ -10,3 +10,6 @@ Konzipieren Sie die Erweiterung dieser Client-Server-Anwendung um die Möglichke
 
 # Produktion
 Implementieren Sie schließlich die Erweiterungen und stellen Sie die Lauffähigkeit im Netz mit Heroku und Mongodb her. Zum Testen können Sie auch gerne versuchen, die Anwendung lokal zu betreiben. Hierzu müssen Sie noch die Node-Treiber installieren und einen entsprechenden Ordner für die Datenbank anlegen. Sehen Sie dazu auch die Abgabe aus der letzten Woche.
+
+## Böhmis Comedians for Worldpeace
+https://www.youtube.com/watch?v=jgbO9KmGPCA
