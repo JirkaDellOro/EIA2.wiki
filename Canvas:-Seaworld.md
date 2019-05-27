@@ -7,3 +7,6 @@ Platzieren Sie mehrere Fische und derlei durch einzelne Funktionsaufrufe im Bild
 Experimentieren Sie mit den grundlegenden Anweisungen des CanvasRenderingContext2D, beachten Sie die MindMap und die Referenzen darin.
 
 Viel Spaß mit Seaworld!
+
+### Inspirationen?
+Was man alles mit dem Canvas cooles machen kann: https://github.com/raphamorim/awesome-canvas
