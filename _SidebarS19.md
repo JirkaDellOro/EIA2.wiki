@@ -21,3 +21,9 @@
 [[Aufgabe 9: Serveranbindung Datenbank | Database: Suche in StudiVZ]]
 
 [[Aufgabe 10: Canvas | Canvas: Seaworld]]
+
+[[Aufgabe 11: Animationen und Klassen | Classes: OO Seaworld]]
+
+***
+
+[[Abschlussaufgabe | Abschlussarbeit S19]]
