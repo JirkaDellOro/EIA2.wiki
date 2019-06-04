@@ -2,10 +2,11 @@
 
 Entwickeln Sie **eine** von diesen drei Applikationen. Sie haben komplett freie Auswahl.
 
-Ihre Aufgabe muss selbstverständlich online einsehbar und benutzbar sein.
+Ihre Aufgabe muss selbstverständlich online einsehbar, über den Steckbreif erreichbar und benutzbar sein.
 
 ### Beachten sie die [Hinweise zur Abschlussarbeit](https://github.com/JirkaDellOro/EIA2/wiki/Hinweise%3A-Abschlussarbeit).
 
+## Deadline: 21.07., 23:59 Uhr
 
 
 # Eisdealer 2.0
