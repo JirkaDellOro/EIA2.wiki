@@ -9,7 +9,7 @@ Animieren Sie mindestens 2 verschiedene Fische und Luftblasen. Haben Sie mindest
 Stillstehende Objekte im Hintergrund sollen nur gezeichnet und deren Abbild mit der Hintergrundgrafik gespeichert werden. Studieren Sie hierzu die Befehle `getImageData`und `putImageData`. Hiermit können Sie bei jedem Animationsframe den Hintergrund restaurieren ohne das jedesmal aufwendige Zeichenbefehle abgearbeitet werden müssen.  
 
 ### Konzeption
-Erstellen Sie für jede Klasse ein kleines Klassendiagramm, in dem Sie den Namen der Klasse, alle erforderlichen Attribute mit Datentypen und die Methoden mit Typ des Rückgabewertes und ggf. der Parameterliste eintragen ([Tafelbild aus dem letzten Jahr](https://github.com/JirkaDellOro/EIA2/blob/master/TafelS18/L10_Animation.jpg)). Malen Sie außerdem Aktivitätsdiagramme zum Hauptprogramm (inklusive der update Methode) sowie zur 
+Erstellen Sie für jede Klasse ein kleines Klassendiagramm, in dem Sie den Namen der Klasse, alle erforderlichen Attribute mit Datentypen und die Methoden mit Typ des Rückgabewertes und ggf. der Parameterliste eintragen ([Tafelbild aus dem letzten Jahr](https://github.com/JirkaDellOro/EIA2/blob/master/TafelS18/L10_Animation.jpg)). Malen Sie außerdem Aktivitätsdiagramme zum Hauptprogramm (inklusive der update Methode) sowie zu den move Funktionen der einzelnen Klassen.
 
 ### Produktion
 Implementieren Sie die Klassen in eigenen Dateien und entfernen Sie den nun überflüssigen Code aus dem Hauptprogramm. Hauptprogramm und Klassen sollen zum gleichen Namespace gehören.
