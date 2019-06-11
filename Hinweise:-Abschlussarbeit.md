@@ -20,7 +20,7 @@ verlieren.
   * Zudem können Sie auf diese Weise relativ schnell einen Lösungsansatz strukturieren und ihn anderen kommunizieren. Gehen Sie davon aus, dass nicht gleich der erste Versuch zum Erfolg führt, sondern das die ersten Diagramme eher Hinführungen für weitere, verbesserte sind.
   * Leiten Sie ggf. ein Klassendiagramm ab, in dem die Klassen mit Objekteigenschaften und -methoden knapp beschrieben sind. Sofern es sinnvoll erscheint, nutzen Sie die Möglichkeit Klassen zu erweitern, also Subklassen zu erstellen.
 * Produktion
-  * Implementieren Sie Ihre Abschlussarbeit syntaktisch korrekt gemäß Ihrer technischen Analyse und nach den festgelegten Stil-Regeln.
+  * Implementieren Sie Ihre Abschlussarbeit syntaktisch korrekt gemäß Ihrer technischen Analyse und nach den festgelegten Stil-Regeln mit Hilfe von Typescript, Nodejs, MongoDB, HTML, und CSS.
   * Testen Sie die Applikation regelmäßig, ausgiebig und frühzeitig. Lassen Sie auch andere Personen testen um festzustellen, ob die Anwendung bedienbar und fehlertolerant ist.
 * Abgabe
   * Platzieren Sie wie üblich einen Link auf die fertige und lauffähige Anwendung im Steckbrief
