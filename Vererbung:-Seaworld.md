@@ -11,8 +11,11 @@ Entwerfen Sie eine Superklasse, von der alle bewegten Objekte ihrer Unterwasserw
 Bei Klick oder Touch in die Unterwasserwelt sollen an der betreffenden Stelle einige Futterflocken entstehen, die langsam zu Boden sinken und dort liegen bleiben.
 
 ## Konzeption
-Zeichnen Sie ein vollständiges Klassendiagramm aller ihrer Klassen inklusive Vererbungsrelationen. Erstellen Sie zudem ein Aktivitätsdiagramm für den Klick/Touch und die Bewegungslogik der Futterflocken.
+Zeichnen Sie ein vollständiges Klassendiagramm aller ihrer Klassen inklusive Vererbungsrelationen. Erstellen Sie zudem ein Aktivitätsdiagramm für den Klick/Touch und die Bewegungslogik der Futterflocken. Abgabe der Konzeption bis Sonntag den 23.6.
 
 ## Implementation
-
 Refaktorieren und erweitern Sie Ihren Code syntaktisch korrekt und unter strenger Berücksichtigung der Stilregeln. Implementieren Sie zudem sinnvolle Konstruktoren.
+
+## Abgabe
+Da am Donnerstag Feiertag ist und darum das Praktikum entfällt, ist die Abgabe der Implementation erst am Sonntag den 30.06.  
+Ich empfehle Ihnen aber dennoch die Aufgabe bereits diese Woche zu machen sofern es Ihnen möglich ist, damit Sie die Woche darauf mehr Zeit haben, sich um alle anderen Abgabe zu kümmern, besonders im Hinblick auf den Tag der Medien. Und natürlich auch damit Sie mehr Zeit mit der Abschlussaufgabe zusammen mit den Betreuern verbringen können 😉.
