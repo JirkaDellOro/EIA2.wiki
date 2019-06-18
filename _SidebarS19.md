@@ -24,6 +24,8 @@
 
 [[Aufgabe 11: Animationen und Klassen | Classes: OO Seaworld]]
 
+[[Aufgabe 12: Vererbungen und Polymorphie | Vererbung: Seaworld]]
+
 ***
 
 [[Abschlussaufgabe | Abschlussarbeit S19]]
