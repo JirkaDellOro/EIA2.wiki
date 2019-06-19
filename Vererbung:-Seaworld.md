@@ -10,6 +10,8 @@ Entwerfen Sie eine Superklasse, von der alle bewegten Objekte ihrer Unterwasserw
 
 Bei Klick oder Touch in die Unterwasserwelt sollen an der betreffenden Stelle einige Futterflocken entstehen, die langsam zu Boden sinken und dort liegen bleiben.
 
+Verwenden Sie nun außerdem Konstruktoren (mit oder ohne Parameter) zur Initialisierung ihrer Instanzen.
+
 ## Konzeption
 Zeichnen Sie ein vollständiges Klassendiagramm aller ihrer Klassen inklusive Vererbungsrelationen. Erstellen Sie zudem ein Aktivitätsdiagramm für den Klick/Touch und die Bewegungslogik der Futterflocken. Abgabe der Konzeption bis Sonntag den 23.6.
 
