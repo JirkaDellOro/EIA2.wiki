@@ -6,7 +6,7 @@ Ihre Aufgabe muss selbstverständlich online einsehbar, über den Steckbreif err
 
 ### Beachten sie die [Hinweise zur Abschlussarbeit](https://github.com/JirkaDellOro/EIA2/wiki/Hinweise%3A-Abschlussarbeit).
 
-## Deadline: 21.07., 23:59 Uhr
+## Deadline: 28.07., 23:59 Uhr
 
 
 # Eisdealer 2.0
